@@ -1,0 +1,355 @@
+import { forwardRef } from "react";
+import { IconBase } from "../../../core/IconBase.js";
+import type { StaticIconProps } from "../../../core/icon.types.js";
+
+export const AcornIconSolid = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 528 576"
+      html={"<path d=\"M446 288C465 288 480 273 480 253V216H48V253C48 272 64 288 83 288H446Z\" fill=\"currentColor\" transform=\"translate(0 504) scale(1 -1)\" />\r\n  <path d=\"M240 504V432H147C49 432 4 373 1 241C1 234 3 228 7 223C12 219 18 216 25 216H48V253C48 272 64 288 83 288H446C465 288 480 273 480 253V216H504C511 216 517 219 522 223C526 228 529 234 528 241C524 373 479 432 382 432H288V504H240ZM48 216V111C48 34 135 -34 264 -72C393 -34 480 34 480 111V216H48Z\" fill=\"currentColor\" transform=\"translate(0 504) scale(1 -1)\" opacity=\"0.4\" />"}
+    />
+  ),
+);
+
+export const AddIconSolid = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 528 576"
+      html={"<path d=\"M192 288V144H336V288H192Z\" fill=\"currentColor\" transform=\"translate(0 504) scale(1 -1)\" />\r\n  <path d=\"M317 480H211C201 480 192 471 192 461V288H336V461C336 471 327 480 317 480ZM19 288C9 288 0 279 0 269V163C0 153 9 144 19 144H192V288H19ZM336 288V144H509C519 144 528 153 528 163V269C528 279 519 288 509 288H336ZM192 144V-29C192 -39 201 -48 211 -48H317C327 -48 336 -39 336 -29V144H192Z\" fill=\"currentColor\" transform=\"translate(0 504) scale(1 -1)\" opacity=\"0.4\" />"}
+    />
+  ),
+);
+
+export const AddressCardIconSolid = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 576 576"
+      html={"<path d=\"M180 240C249 240 306 187 312 120H49C55 187 111 240 180 240ZM253 384C260 370 264 353 264 336C264 283 226 240 180 240C134 240 96 283 96 336C96 353 100 370 107 384H253Z\" fill=\"currentColor\" transform=\"translate(0 504) scale(1 -1)\" />\r\n  <path d=\"M180 432C149 432 122 413 107 384H253C238 413 211 432 180 432ZM29 384C13 384 0 371 0 355V5C0 -11 13 -24 29 -24H547C563 -24 576 -11 576 5V355C576 371 563 384 547 384H253C260 370 264 354 264 336C264 283 226 240 180 240C134 240 96 283 96 336C96 354 100 370 107 384H29ZM180 240C249 240 306 187 312 120H49C55 187 111 240 180 240Z\" fill=\"currentColor\" transform=\"translate(0 504) scale(1 -1)\" opacity=\"0.4\" />"}
+    />
+  ),
+);
+
+export const AdjustIconSolid = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 576 576"
+      html={"<path d=\"M204 -8C227 -17 251 -22 277 -24H288V-72L275 -71C244 -70 215 -63 187 -53L204 -8ZM288 456C258 456 230 450 204 441L187 485C214 496 244 502 275 504C279 504 284 504 288 504V456Z\" fill=\"currentColor\" transform=\"translate(0 504) scale(1 -1)\" />\r\n  <path d=\"M288 504V456H300C427 449 528 344 528 216C528 84 420 -24 288 -24C288 -24 288 -24 288 -24C288 -24 288 -24 288 -24C288 -24 288 -24 288 -24V-72C288 -72 288 -72 288 -72C288 -72 288 -72 288 -72C288 -72 288 -72 288 -72C447 -72 576 57 576 216C576 373 451 500 295 504H288ZM275 504C122 497 0 371 0 216C0 57 129 -72 288 -72L275 -71C244 -70 215 -63 187 -53L204 -8C227 -17 251 -22 277 -23L288 -24V456C288 456 288 456 288 456C288 456 288 456 288 456C258 456 230 450 204 441L187 485C214 496 244 502 275 504Z\" fill=\"currentColor\" transform=\"translate(0 504) scale(1 -1)\" opacity=\"0.4\" />"}
+    />
+  ),
+);
+
+export const AlarmClockIconSolid = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 576 576"
+      html={"<path d=\"M288 360C301 360 312 349 312 336V198L520 131C516 116 510 101 503 86L281 157C271 160 264 169 264 180V336C264 349 275 360 288 360ZM170 385C184 371 184 349 170 334C155 320 133 320 119 334L106 348C121 366 140 382 160 395L169 385ZM170 385ZM416 395C437 382 455 366 471 348L457 335C443 320 421 320 407 335C392 349 392 371 407 385L416 395Z\" fill=\"currentColor\" transform=\"translate(0 504) scale(1 -1)\" />\r\n  <path d=\"M120 504C90 504 63 493 42 475C39 474 37 472 35 469C32 467 30 465 29 462C11 441 0 414 0 384C0 364 16 348 36 348C55 348 70 362 72 381L105 348C121 366 140 382 160 395L123 432C141 433 156 449 156 468C156 488 140 504 120 504ZM456 504C436 504 420 488 420 468C420 449 435 434 453 432L416 395C379 418 335 432 288 432C241 432 197 418 160 395L170 385C184 371 184 349 170 334C155 320 133 320 119 334L106 348C70 306 48 251 48 192C48 134 69 81 103 39L29 -72H115L157 -9C195 -34 240 -48 288 -48C336 -48 381 -34 419 -9L461 -72H547L473 39C485 54 495 69 503 86L545 73C557 69 571 76 575 89C579 101 572 115 559 119L520 131C525 151 528 171 528 192C528 251 506 306 471 348L458 334C443 320 421 320 407 334C393 349 393 371 407 385L416 395C437 382 455 366 471 348L504 381C506 363 521 348 540 348C560 348 576 364 576 384C576 414 565 441 547 462C546 465 544 467 541 469C539 472 537 474 534 475C513 493 486 504 456 504ZM264 336C264 349 275 360 288 360C301 360 312 349 312 336V198L520 131C516 116 510 101 503 86L281 157C271 160 264 169 264 180V336Z\" fill=\"currentColor\" transform=\"translate(0 504) scale(1 -1)\" opacity=\"0.4\" />"}
+    />
+  ),
+);
+
+export const AlienIconSolid = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 576 576"
+      html={"<path d=\"M81 331C184 293 259 192 264 72C197 75 137 103 91 146C79 183 72 223 72 264C72 287 75 310 81 331ZM496 331C501 310 504 287 504 264C504 223 497 183 485 146C439 103 379 75 312 72C317 192 392 293 496 331Z\" fill=\"currentColor\" transform=\"translate(0 504) scale(1 -1)\" />\r\n  <path d=\"M288 504C190 504 107 431 81 331C184 293 259 192 264 72C197 75 137 103 91 146C123 48 196 -32 288 -72C380 -32 453 48 485 146C439 103 379 75 312 72C317 192 392 293 495 331C469 431 386 504 288 504ZM0 347C3 268 38 196 91 146C79 183 72 223 72 264C72 287 75 310 81 331C55 340 28 346 0 347ZM576 347C548 346 521 340 495 331C501 310 504 287 504 264C504 223 497 183 485 146C538 196 573 268 576 347Z\" fill=\"currentColor\" transform=\"translate(0 504) scale(1 -1)\" opacity=\"0.4\" />"}
+    />
+  ),
+);
+
+export const AnchorIconSolid = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 576 576"
+      html={"<path d=\"M264 25C272 24 280 24 289 24C297 24 305 24 312 25V-23C305 -24 297 -24 289 -24H288C280 -24 272 -24 264 -23V25ZM471 157C474 170 487 178 500 174C513 171 521 158 518 145C514 129 508 114 502 100L454 112C461 126 467 141 471 157ZM77 174C90 178 103 170 106 157C110 141 116 126 123 113L75 101C69 114 64 129 60 145C56 158 64 171 77 174Z\" fill=\"currentColor\" transform=\"translate(0 504) scale(1 -1)\" />\r\n  <path d=\"M288 504C235 504 192 461 192 408C192 363 223 326 264 315V25C197 31 150 60 123 113L169 124C180 127 184 140 176 148L72 256V255C64 263 51 260 48 249L7 106C4 95 14 85 24 88L75 101C69 114 64 129 60 145C56 158 64 171 77 174C90 178 103 170 106 157C111 141 116 126 123 113L75 101C110 26 175 -17 265 -23V-48C265 -61 275 -72 289 -72C302 -72 313 -61 313 -48V-23C305 -24 297 -24 289 -24C280 -24 272 -24 265 -23V25C272 24 280 24 289 24C297 24 305 24 313 25V315C354 326 385 363 385 408C385 461 342 504 289 504ZM288 504ZM336 408C336 381 315 360 288 360C262 360 240 381 240 408C240 435 262 456 288 456C315 456 336 435 336 408ZM505 255 401 148C393 140 397 127 407 124L454 112C427 60 380 30 312 25V-23C402 -17 468 26 502 100L552 88C563 85 573 95 569 106H570L529 249C526 260 512 263 505 255ZM471 157C474 170 487 178 500 174C513 171 521 158 518 145C514 129 508 114 502 100L454 112C461 126 467 141 471 157Z\" fill=\"currentColor\" transform=\"translate(0 504) scale(1 -1)\" opacity=\"0.4\" />"}
+    />
+  ),
+);
+
+export const AngleDownIconSolid = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 576 576"
+      html={"<path d=\"M289 192C342 192 385 235 385 288H193C193 235 236 192 289 192Z\" fill=\"currentColor\" transform=\"translate(0 504) scale(1 -1)\" />\r\n  <path d=\"M289 384C237 384 195 344 193 293V288H385C385 235 342 192 289 192C236 192 193 235 193 288H9C1 288 -3 279 3 274L289 0L574 274C579 279 576 288 568 288H385L384 293C382 344 340 384 289 384Z\" fill=\"currentColor\" transform=\"translate(0 504) scale(1 -1)\" opacity=\"0.4\" />"}
+    />
+  ),
+);
+
+export const AngleLeftIconSolid = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 432 576"
+      html={"<path d=\"M192 216C192 163 235 120 288 120V312C235 312 192 269 192 216Z\" fill=\"currentColor\" transform=\"translate(0 504) scale(1 -1)\" />\r\n  <path d=\"M274 501 0 216 274 -69C279 -75 288 -71 288 -63V120H293C344 123 384 165 384 216C384 267 344 309 293 312H288V120C235 120 192 163 192 216C192 269 235 312 288 312C288 312 288 312 288 312C288 312 288 312 288 312V495C288 503 279 507 274 501Z\" fill=\"currentColor\" transform=\"translate(0 504) scale(1 -1)\" opacity=\"0.4\" />"}
+    />
+  ),
+);
+
+export const AngleRightIconSolid = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 432 576"
+      html={"<path d=\"M240 216C240 163 197 120 144 120V312C197 312 240 269 240 216Z\" fill=\"currentColor\" transform=\"translate(0 504) scale(1 -1)\" />\r\n  <path d=\"M144 495V312C144 312 144 312 144 312C144 312 144 312 144 312C197 312 240 269 240 216C240 163 197 120 144 120V312H139C88 309 48 267 48 216C48 165 88 123 139 120H144V-63C144 -71 153 -75 158 -69L432 216L158 501C153 507 144 503 144 495Z\" fill=\"currentColor\" transform=\"translate(0 504) scale(1 -1)\" opacity=\"0.4\" />"}
+    />
+  ),
+);
+
+export const AngleUpIconSolid = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 576 576"
+      html={"<path d=\"M289 240C342 240 385 197 385 144H193C193 197 236 240 289 240Z\" fill=\"currentColor\" transform=\"translate(0 504) scale(1 -1)\" />\r\n  <path d=\"M289 432 3 158C-2 153 1 144 9 144H193C193 197 236 240 289 240C342 240 385 197 385 144H193V139C195 88 237 48 289 48C340 48 382 88 384 139L385 144H568C576 144 579 153 574 158L289 432Z\" fill=\"currentColor\" transform=\"translate(0 504) scale(1 -1)\" opacity=\"0.4\" />"}
+    />
+  ),
+);
+
+export const AppleAltIconSolid = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 576 576"
+      html={"<path d=\"M422 384C425 384 428 383 431 383C399 326 340 288 272 288C265 288 257 289 250 290C249 297 248 305 248 313C248 338 253 362 262 384H422Z\" fill=\"currentColor\" transform=\"translate(0 504) scale(1 -1)\" />\r\n  <path d=\"M432 504C355 504 289 454 262 384H154C62 379 -8 296 1 170C10 44 93 -77 186 -72C206 -71 225 -64 242 -52C269 -34 307 -34 334 -52C351 -64 370 -71 390 -72C483 -77 567 44 576 170C584 292 520 373 431 383C400 326 340 288 273 288C265 288 258 289 250 290C249 297 249 305 249 313C249 338 253 362 262 384H423C426 383 428 383 431 383C447 411 456 444 456 479C456 487 456 495 455 502C447 503 440 504 432 504Z\" fill=\"currentColor\" transform=\"translate(0 504) scale(1 -1)\" opacity=\"0.4\" />"}
+    />
+  ),
+);
+
+export const ArchiveIconSolid = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 576 576"
+      html={"<path d=\"M348 264C368 264 384 248 384 228C384 208 368 192 348 192H228C208 192 192 208 192 228C192 248 208 264 228 264H348ZM528 336H48V408H528V336Z\" fill=\"currentColor\" transform=\"translate(0 504) scale(1 -1)\" />\r\n  <path d=\"M0 480V336H48V408H528V336H576V480H0ZM48 336V-12C48 -32 64 -48 84 -48H492C512 -48 528 -32 528 -12V336H48ZM192 228C192 248 208 264 228 264H348C368 264 384 248 384 228C384 208 368 192 348 192H228C208 192 192 208 192 228Z\" fill=\"currentColor\" transform=\"translate(0 504) scale(1 -1)\" opacity=\"0.4\" />"}
+    />
+  ),
+);
+
+export const ArrowDownIconSolid = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 576 576"
+      html={"<path d=\"M169 216V120H409V216H169Z\" fill=\"currentColor\" transform=\"translate(0 504) scale(1 -1)\" />\r\n  <path d=\"M186 504C176 504 168 496 168 486V216H408V486C408 496 401 504 391 504H186ZM9 216C1 216 -3 207 3 202L289 -72L574 202C579 207 576 216 568 216H409V120H169V216H9Z\" fill=\"currentColor\" transform=\"translate(0 504) scale(1 -1)\" opacity=\"0.4\" />"}
+    />
+  ),
+);
+
+export const ArrowDownToLineIconSolid = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 576 576"
+      html={"<path d=\"M312 408C312 421 301 432 288 432C275 432 264 421 264 408V336H312V408Z\" fill=\"currentColor\" transform=\"translate(0 504) scale(1 -1)\" />\r\n  <path d=\"M0 504V336H264V408C264 421 275 432 288 432C301 432 312 421 312 408V336H576V504H0ZM264 336V10L209 65C200 74 184 74 175 65C166 55 166 40 175 31L271 -65L273 -67C282 -74 296 -74 305 -65L401 31C410 40 410 56 401 65C392 74 376 74 367 65L312 10V336H264Z\" fill=\"currentColor\" transform=\"translate(0 504) scale(1 -1)\" opacity=\"0.4\" />"}
+    />
+  ),
+);
+
+export const ArrowDownWideShortIconSolid = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 576 576"
+      html={"<path d=\"M193 408V360H289V408H193ZM193 312V264H385V312H193ZM193 216V168H481V216H193Z\" fill=\"currentColor\" transform=\"translate(0 504) scale(1 -1)\" />\r\n  <path d=\"M97 504C83 504 73 493 73 480V10L42 41C32 50 17 50 8 41C-2 31 -2 16 8 7L80 -65C85 -70 91 -72 97 -72C103 -72 109 -70 114 -65L186 7C195 16 195 31 186 41C176 50 161 50 152 41H151L120 10V480C120 493 110 504 96 504ZM97 504ZM193 504V408H289V504H193ZM193 408V264V312H385V408H289V360H193V408ZM385 312V264H193V216H481V312H385ZM193 216V72H577V216H481V168H193V216Z\" fill=\"currentColor\" transform=\"translate(0 504) scale(1 -1)\" opacity=\"0.4\" />"}
+    />
+  ),
+);
+
+export const ArrowFromBottomIconSolid = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 576 576"
+      html={"<path d=\"M312 24C312 11 301 0 288 0C275 0 264 11 264 24V120H312V24Z\" fill=\"currentColor\" transform=\"translate(0 504) scale(1 -1)\" />\r\n  <path d=\"M273 499 271 497 175 401C166 392 166 376 175 367C184 358 200 358 209 367L264 422V120H312V422L367 367C376 358 392 358 401 367C410 376 410 392 401 401L305 497C296 506 282 506 273 499ZM0 120V-72H576V120H312V24C312 11 301 0 288 0C275 0 264 11 264 24V120H0Z\" fill=\"currentColor\" transform=\"translate(0 504) scale(1 -1)\" opacity=\"0.4\" />"}
+    />
+  ),
+);
+
+export const ArrowLeftIconSolid = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 576 576"
+      html={"<path d=\"M192 336V96H288V336H192Z\" fill=\"currentColor\" transform=\"translate(0 504) scale(1 -1)\" />\r\n  <path d=\"M274 501 0 216 274 -69C279 -75 288 -71 288 -63V96H192V336H288V495C288 503 279 507 274 501ZM288 336V96H558C568 96 576 104 576 114V318C576 328 568 336 558 336H288Z\" fill=\"currentColor\" transform=\"translate(0 504) scale(1 -1)\" opacity=\"0.4\" />"}
+    />
+  ),
+);
+
+export const ArrowLeftRotateIconSolid = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 576 576"
+      html={"<path d=\"M312 312C391 312 456 247 456 168C456 89 392 24 312 24H192V72H312C365 72 408 115 408 168C408 221 365 264 312 264H192V312H312Z\" fill=\"currentColor\" transform=\"translate(0 504) scale(1 -1)\" />\r\n  <path d=\"M218 504C204 504 192 492 192 478V312H312C391 312 456 247 456 168C456 89 392 24 312 24H192V-46C192 -60 204 -72 218 -72H550C564 -72 576 -60 576 -46V478C576 492 564 504 550 504H218ZM103 401 7 305C-2 296 -2 280 7 271L103 175C108 170 114 168 120 168C126 168 132 171 137 175C146 185 146 200 137 209L82 264H192V312H82L137 367C146 376 146 391 137 401C127 410 112 410 103 401ZM192 264V72H312C365 72 408 115 408 168C408 221 365 264 312 264H192ZM110 72C97 72 86 61 86 48C86 35 97 24 110 24H192V72H110Z\" fill=\"currentColor\" transform=\"translate(0 504) scale(1 -1)\" opacity=\"0.4\" />"}
+    />
+  ),
+);
+
+export const ArrowRightIconSolid = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 576 576"
+      html={"<path d=\"M288 336V96H384V336H288Z\" fill=\"currentColor\" transform=\"translate(0 504) scale(1 -1)\" />\r\n  <path d=\"M288 495V336H384V96H288V-63C288 -71 297 -75 302 -69L576 216L302 501C297 507 288 503 288 495ZM18 336C8 336 0 328 0 318V114C0 104 8 96 18 96H288V336H18Z\" fill=\"currentColor\" transform=\"translate(0 504) scale(1 -1)\" opacity=\"0.4\" />"}
+    />
+  ),
+);
+
+export const ArrowRightArrowLeftIconSolid = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 576 576"
+      html={"<path d=\"M216 264V168H360V264H216Z\" fill=\"currentColor\" transform=\"translate(0 504) scale(1 -1)\" />\r\n  <path d=\"M417 426C407 418 405 403 414 393L441 360H216V264H360V168H441L414 135C405 125 406 110 417 102C421 98 427 96 432 96C439 96 446 99 451 105L571 249C578 258 578 271 571 279L451 423C442 434 427 435 417 427ZM417 426ZM125 327 6 183C-2 174 -2 162 6 153L126 9C130 3 137 0 144 0C150 0 155 2 160 6C170 14 171 29 163 39L136 72H360V168H216V264H136C136 264 135 263 134 263L162 297C171 307 170 322 159 330C149 339 134 338 126 327ZM125 327Z\" fill=\"currentColor\" transform=\"translate(0 504) scale(1 -1)\" opacity=\"0.4\" />"}
+    />
+  ),
+);
+
+export const ArrowRightFromBracketIconSolid = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 576 576"
+      html={"<path d=\"M192 192H120C107 192 96 203 96 216C96 229 107 240 120 240H192V192Z\" fill=\"currentColor\" transform=\"translate(0 504) scale(1 -1)\" />\r\n  <path d=\"M36 504C16 504 0 488 0 468V-36C0 -56 16 -72 36 -72H264V24H192V192H120C107 192 96 203 96 216C96 229 107 240 120 240H192V408H264V504H36ZM439 329C430 320 430 304 439 295L494 240H192V192H494L439 137C430 128 430 112 439 103C448 94 464 94 473 103L569 199C578 208 578 222 571 231L569 233L473 329C464 338 448 338 439 329Z\" fill=\"currentColor\" transform=\"translate(0 504) scale(1 -1)\" opacity=\"0.4\" />"}
+    />
+  ),
+);
+
+export const ArrowRightRotateIconSolid = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 576 576"
+      html={"<path d=\"M346 72C359 72 370 61 370 48C370 35 359 24 346 24H192V72H346ZM319 401C329 410 344 410 353 401L449 305C458 295 458 280 449 271L353 175C348 170 342 168 336 168C330 168 324 170 319 175C310 185 310 200 319 209L374 264H192V312H374L319 367C310 376 310 391 319 401Z\" fill=\"currentColor\" transform=\"translate(0 504) scale(1 -1)\" />\r\n  <path d=\"M218 504C204 504 192 492 192 478V312H374L319 367C310 376 310 391 319 401C329 410 344 410 353 401L449 305C458 295 458 280 449 271L353 175C348 170 342 168 336 168C330 168 324 170 319 175C310 185 310 200 319 209L374 264H192V312H144C65 312 0 247 0 168C0 89 65 24 144 24H192V-46C192 -60 204 -72 218 -72H550C564 -72 576 -60 576 -46V478C576 492 564 504 550 504H218ZM48 168C48 221 91 264 144 264H192V72H346C359 72 370 61 370 48C370 35 359 24 346 24H192V72H144C91 72 48 115 48 168Z\" fill=\"currentColor\" transform=\"translate(0 504) scale(1 -1)\" opacity=\"0.4\" />"}
+    />
+  ),
+);
+
+export const ArrowRightToBracketIconSolid = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 576 576"
+      html={"<path d=\"M449 233 451 231C458 222 458 208 449 199L384 134V298L449 233Z\" fill=\"currentColor\" transform=\"translate(0 504) scale(1 -1)\" />\r\n  <path d=\"M312 504V408H384V298L449 233L451 231C458 222 458 208 449 199L384 134V24H312V-72H540C560 -72 576 -56 576 -36V468C576 488 560 504 540 504H312ZM319 329C310 320 310 304 319 295L374 240H24C11 240 0 229 0 216C0 203 11 192 24 192H374L319 137C310 128 310 112 319 103C328 94 344 94 353 103L384 134V298L353 329C344 338 328 338 319 329Z\" fill=\"currentColor\" transform=\"translate(0 504) scale(1 -1)\" opacity=\"0.4\" />"}
+    />
+  ),
+);
+
+export const ArrowUpIconSolid = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 576 576"
+      html={"<path d=\"M169 312V216H409V312H169Z\" fill=\"currentColor\" transform=\"translate(0 504) scale(1 -1)\" />\r\n  <path d=\"M289 504 3 230C-2 225 1 216 9 216H168V312H408V216H568C575 216 579 225 574 230L289 504ZM169 216V-54C169 -64 176 -72 186 -72H391C401 -72 409 -64 409 -54V216H169Z\" fill=\"currentColor\" transform=\"translate(0 504) scale(1 -1)\" opacity=\"0.4\" />"}
+    />
+  ),
+);
+
+export const ArrowUpFromBracketIconSolid = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 576 576"
+      html={"<path d=\"M312 120V48C312 35 301 24 288 24C275 24 264 35 264 48V120H312Z\" fill=\"currentColor\" transform=\"translate(0 504) scale(1 -1)\" />\r\n  <path d=\"M273 499 271 497 175 401C166 392 166 376 175 367C184 358 200 358 209 367L264 422V120H312V422L367 367C376 358 392 358 401 367C410 376 410 392 401 401L305 497C296 506 282 506 273 499ZM0 192V-36C0 -56 16 -72 36 -72H540C560 -72 576 -56 576 -36V192H480V120H312V48C312 35 301 24 288 24C275 24 264 35 264 48V120H96V192H0Z\" fill=\"currentColor\" transform=\"translate(0 504) scale(1 -1)\" opacity=\"0.4\" />"}
+    />
+  ),
+);
+
+export const ArrowUpRightFromSquareIconSolid = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 576 576"
+      html={"<path d=\"M404 360C419 360 432 347 432 332V326L242 137C238 132 232 130 225 130C219 130 213 132 208 137C199 146 199 161 208 170L398 360H404Z\" fill=\"currentColor\" transform=\"translate(0 504) scale(1 -1)\" />\r\n  <path d=\"M416 504C403 504 392 493 392 480C392 467 403 456 416 456H494L398 360H404C419 360 432 347 432 332V326L243 137C238 132 232 130 225 130C219 130 213 132 208 137C199 146 199 161 208 170L398 360H28C13 360 0 347 0 332V-44C0 -59 13 -72 28 -72H404C419 -72 432 -59 432 -44V326L528 422V344C528 331 539 320 552 320C565 320 576 331 576 344V480C576 493 565 504 552 504H416Z\" fill=\"currentColor\" transform=\"translate(0 504) scale(1 -1)\" opacity=\"0.4\" />"}
+    />
+  ),
+);
+
+export const ArrowUpWideShortIconSolid = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 576 576"
+      html={"<path d=\"M192 264V216H480V264H192ZM192 168V120H384V168H192ZM192 72V24H288V72H192Z\" fill=\"currentColor\" transform=\"translate(0 504) scale(1 -1)\" />\r\n  <path d=\"M79 497 7 425C-2 416 -2 400 7 391C16 382 32 382 41 391L72 422V-48C72 -61 83 -72 96 -72C109 -72 120 -61 120 -48V422L151 391C156 386 162 384 168 384C174 384 180 387 185 391C194 401 194 416 185 425L113 497C104 506 89 506 79 497ZM192 360V264H480V216H192V168H384V120H480V216H576V360H192ZM192 120V72H288V24H192V-72H288V24H384V120H192Z\" fill=\"currentColor\" transform=\"translate(0 504) scale(1 -1)\" opacity=\"0.4\" />"}
+    />
+  ),
+);
+
+export const ArrowsRotateIconSolid = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 576 576"
+      html={"<path d=\"M127 209C137 218 152 218 161 209C170 200 171 184 161 175L130 144H216V72H72V154L127 209ZM504 278 449 223C445 218 439 216 432 216C426 216 420 218 415 223C406 232 406 248 415 257L446 288H360V360H504V278Z\" fill=\"currentColor\" transform=\"translate(0 504) scale(1 -1)\" />\r\n  <path d=\"M416 497C406 487 406 472 416 463L447 432H144C104 432 72 400 72 360V154L7 89C-2 80 -2 64 7 55L127 -65C132 -69 138 -72 144 -72C150 -72 156 -70 161 -65C171 -55 171 -40 161 -31L130 0H432C472 0 504 32 504 72V278L569 343C579 353 579 368 569 377L449 497C440 506 425 506 416 497ZM360 288V360H504V278L449 223C445 218 439 216 432 216C426 216 420 219 415 223C406 233 406 248 415 257L446 288H360V144H216V288H360ZM127 209C137 218 152 218 161 209C170 200 171 184 161 175L130 144H216V72H72V154L127 209Z\" fill=\"currentColor\" transform=\"translate(0 504) scale(1 -1)\" opacity=\"0.4\" />"}
+    />
+  ),
+);
+
+export const AtIconSolid = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 528 576"
+      html={"<path d=\"M519 147C504 92 448 60 394 75C420 99 440 130 449 165L519 147ZM389 182C380 153 363 127 342 108C320 133 311 167 320 201L389 182Z\" fill=\"currentColor\" transform=\"translate(0 504) scale(1 -1)\" />\r\n  <path d=\"M264 480C118 480 0 362 0 216C0 70 118 -48 264 -48C386 -48 488 34 519 146C519 146 519 146 519 147C525 169 528 192 528 216C528 362 410 480 264 480ZM72 216C72 322 158 408 264 408C370 408 456 322 456 216C456 198 454 182 449 166C445 150 429 140 413 144C395 149 386 167 390 182H389C393 193 395 204 396 216C403 296 349 360 277 360C204 360 139 296 132 216C125 136 179 72 252 72C285 72 317 86 342 108C355 92 373 81 394 75C394 75 394 75 394 75C360 43 314 24 264 24C158 24 72 110 72 216ZM204 210C208 257 246 288 276 288C301 288 328 266 324 222C320 175 282 144 252 144C227 144 200 166 204 210ZM342 108C320 133 311 167 320 201L389 182C380 153 363 127 342 108ZM394 75C420 99 440 130 449 166L519 147C504 93 448 60 394 75Z\" fill=\"currentColor\" transform=\"translate(0 504) scale(1 -1)\" opacity=\"0.4\" />"}
+    />
+  ),
+);
+
+export const AtomAltIconSolid = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 576 576"
+      html={"<path d=\"M288 25C304 16 321 7 337 0C321 -11 305 -21 288 -30C272 -21 255 -11 239 0C255 7 271 16 288 25ZM336 216C344 216 352 214 358 210C351 178 326 153 293 146C290 152 288 160 288 168C288 194 310 216 336 216ZM72 265C79 249 87 233 97 216C87 199 79 183 72 167C61 183 51 200 43 216C51 232 61 249 72 265ZM504 265C515 249 525 233 534 216C525 200 515 183 504 167C497 183 489 200 479 216C489 233 497 249 504 266ZM504 265ZM288 462C305 453 321 443 338 432C321 425 305 416 288 407C271 416 255 425 238 432C255 443 272 453 288 462Z\" fill=\"currentColor\" transform=\"translate(0 504) scale(1 -1)\" />\r\n  <path d=\"M137 504C97 504 62 492 37 467C-16 414 -10 317 43 216C-10 115 -16 18 37 -35C62 -60 97 -72 137 -72C183 -72 235 -57 288 -29C341 -57 393 -72 439 -72C479 -72 514 -60 539 -35C592 18 586 115 534 216C525 200 515 183 504 167C497 183 489 200 479 216C489 233 497 249 504 266C515 249 525 233 534 216C586 317 592 415 539 467C514 492 479 504 439 504C394 504 341 489 288 462C235 489 183 504 137 504ZM238 432C255 443 272 453 288 462C305 453 321 443 338 432C373 448 408 456 439 456C468 456 490 448 505 433C535 403 536 339 504 266C483 297 458 328 429 357C400 386 369 411 338 432C321 425 305 416 288 407C271 416 255 425 238 432ZM71 433C86 448 108 456 138 456C168 456 203 447 238 432C207 411 176 386 147 357C118 327 93 297 72 265C40 339 41 403 71 433ZM181 323C214 356 251 384 288 406C325 384 362 356 395 323C430 288 458 251 479 216C458 181 430 144 395 109C362 76 325 47 288 25C251 47 214 76 181 109C146 144 118 181 97 216C118 251 146 288 181 323ZM276 312C230 312 192 274 192 228C192 182 230 144 276 144C282 144 288 145 293 146C301 130 318 120 336 120C362 120 384 141 384 168C384 186 374 202 358 210C359 216 360 222 360 228C360 274 322 312 276 312ZM43 216C51 232 61 249 72 265C79 249 87 233 97 216C87 199 79 183 72 167C61 183 51 200 43 216ZM288 168C288 194 310 216 336 216C344 216 352 214 358 210C351 178 326 153 293 146C290 152 288 160 288 168ZM429 75C458 105 483 136 504 167C536 93 536 29 505 -1C490 -16 468 -24 439 -24C408 -24 373 -16 337 0C321 -11 305 -21 288 -29C272 -21 255 -11 239 0C255 7 271 16 288 26C304 16 321 7 337 0C369 21 400 46 429 75ZM71 -1C41 29 40 93 72 167C93 136 118 105 147 75C177 46 207 21 238 0C203 -15 168 -24 137 -24C108 -24 86 -16 71 -1Z\" fill=\"currentColor\" transform=\"translate(0 504) scale(1 -1)\" opacity=\"0.4\" />"}
+    />
+  ),
+);
+
+export const AutomobileIconSolid = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 576 576"
+      html={"<path d=\"M132 120C178 120 216 82 216 36C216 32 216 28 215 24H49C48 28 48 32 48 36C48 82 86 120 132 120ZM444 120C490 120 528 82 528 36C528 32 528 28 527 24H361C360 28 360 32 360 36C360 82 398 120 444 120ZM204 336C211 336 216 331 216 324V252C216 245 211 240 204 240H105C97 240 91 247 93 254L106 326C107 332 112 336 118 336H204ZM402 240H276C269 240 264 245 264 252V324C264 331 269 336 276 336H374L402 240Z\" fill=\"currentColor\" transform=\"translate(0 504) scale(1 -1)\" />\r\n  <path d=\"M121 384C93 384 68 364 62 336L36 204L24 188C8 167 0 142 0 116V48C0 35 11 24 24 24H49C48 28 48 32 48 36C48 82 86 120 132 120C178 120 216 82 216 36C216 32 216 28 215 24H361C360 28 360 32 360 36C360 82 398 120 444 120C490 120 528 82 528 36C528 32 528 28 527 24H554C566 24 576 34 576 46V66C576 162 498 240 402 240H276C269 240 264 245 264 252V324C264 331 269 336 276 336H374L373 341C365 366 342 384 315 384H121ZM106 326C107 332 112 336 118 336H204C211 336 216 331 216 324V252C216 245 211 240 204 240H105C97 240 91 247 93 254L106 326ZM374 336 402 240H440C448 240 454 248 451 256L429 328C427 333 422 336 417 336H374ZM49 24C55 -17 90 -48 132 -48C174 -48 209 -17 215 24H49ZM361 24C367 -17 402 -48 444 -48C486 -48 521 -17 527 24H361Z\" fill=\"currentColor\" transform=\"translate(0 504) scale(1 -1)\" opacity=\"0.4\" />"}
+    />
+  ),
+);

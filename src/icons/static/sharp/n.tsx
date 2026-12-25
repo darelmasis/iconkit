@@ -1,0 +1,1279 @@
+import { forwardRef } from "react";
+import { IconBase } from "../../../core/IconBase.js";
+import type { StaticIconProps } from "../../../core/icon.types.js";
+
+export const NIconLight = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 384 512"
+      html={"<path d=\"M0 400V416H23L28 410L352 28V416H384V-32H361L356 -26L32 356V-32H0V400Z\" fill=\"currentColor\" transform=\"translate(0 448) scale(1 -1)\" />"}
+    />
+  ),
+);
+
+export const NIconRegular = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 384 512"
+      html={"<path d=\"M0 392V416H35L42 407L336 58V416H384V-32H349L342 -24L48 326V-32H0V392Z\" fill=\"currentColor\" transform=\"translate(0 448) scale(1 -1)\" />"}
+    />
+  ),
+);
+
+export const NIconSolid = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 384 512"
+      html={"<path d=\"M0 416H47L57 404L320 88V416H384V-32H337L327 -21L64 296V-32H0V416Z\" fill=\"currentColor\" transform=\"translate(0 448) scale(1 -1)\" />"}
+    />
+  ),
+);
+
+export const NIconThin = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 384 512"
+      html={"<path d=\"M0 408V416H12L14 413L368 -2V416H384V-32H372L370 -29L16 386V-32H0V408Z\" fill=\"currentColor\" transform=\"translate(0 448) scale(1 -1)\" />"}
+    />
+  ),
+);
+
+export const NairaSignIconLight = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 448 512"
+      html={"<path d=\"M80 416H64V192H0V160H64V-32H96V160H226L349 -25L354 -32H384V160H448V192H384V416H352V192H243L99 409L94 416H80ZM265 160H352V29L265 160ZM205 192H96V355L205 192Z\" fill=\"currentColor\" transform=\"translate(0 448) scale(1 -1)\" />"}
+    />
+  ),
+);
+
+export const NairaSignIconRegular = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 448 512"
+      html={"<path d=\"M88 416H64V192H0V144H64V-32H112V144H227L335 -21L342 -32H384V144H448V192H384V416H336V192H253L114 405L106 416H88ZM284 144H336V64L284 144ZM195 192H112V320L195 192Z\" fill=\"currentColor\" transform=\"translate(0 448) scale(1 -1)\" />"}
+    />
+  ),
+);
+
+export const NairaSignIconSolid = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 448 512"
+      html={"<path d=\"M96 416H64V192H8V144H64V-32H128V144H217L320 -17L329 -32H384V144H440V192H384V416H320V192H262L128 401L119 416H96ZM293 144H320V101L293 144ZM186 192H128V283L186 192Z\" fill=\"currentColor\" transform=\"translate(0 448) scale(1 -1)\" />"}
+    />
+  ),
+);
+
+export const NairaSignIconThin = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 448 512"
+      html={"<path d=\"M72 416H64V192H0V176H64V-32H80V176H225L364 -29L367 -32H384V176H448V192H384V416H368V192H234L84 412L82 416H72ZM245 176H368V-6L245 176ZM214 192H80V390L214 192Z\" fill=\"currentColor\" transform=\"translate(0 448) scale(1 -1)\" />"}
+    />
+  ),
+);
+
+export const NarwhalIconLight = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 640 512"
+      html={"<path d=\"M639 425 562 258C609 226 640 173 640 112C640 15 561 -64 464 -64H240C176 -64 121 -27 96 27C88 43 83 61 81 80C80 85 80 91 80 96V184L0 224V352L96 304L192 352V224L112 184V80L113 81L144 104L323 242C363 272 411 288 460 288H464C489 288 513 283 534 273L609 439L639 425ZM240 -32H464C544 -32 608 32 608 112C608 191 544 256 464 256H460C418 256 377 242 343 216L132 54L122 47C141 1 187 -32 240 -32ZM504 176C517 176 528 165 528 152C528 139 517 128 504 128C491 128 480 139 480 152C480 165 491 176 504 176ZM110 275 96 268C92 270 71 281 32 300V244L96 212L160 244V300L110 275Z\" fill=\"currentColor\" transform=\"translate(0 448) scale(1 -1)\" />"}
+    />
+  ),
+);
+
+export const NarwhalIconRegular = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 640 512"
+      html={"<path d=\"M587 237C620 206 640 161 640 112C640 15 561 -64 464 -64H232C178 -64 130 -37 101 4C86 26 76 52 73 80C72 85 72 91 72 96V188L0 224V352L96 304L192 352V224L120 188V80L121 81C134 91 202 144 323 240C363 271 411 288 461 288H464C481 288 497 286 512 281L640 448L587 237ZM232 -16H464C535 -16 592 41 592 112C592 183 535 240 464 240H461C422 240 384 227 353 202L150 42L139 34C159 4 193 -16 232 -16ZM496 168C509 168 520 157 520 144C520 131 509 120 496 120C483 120 472 131 472 144C472 157 483 168 496 168Z\" fill=\"currentColor\" transform=\"translate(0 448) scale(1 -1)\" />"}
+    />
+  ),
+);
+
+export const NarwhalIconSolid = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 640 512"
+      html={"<path d=\"M640 112C640 161 620 205 587 237L640 448L512 281C496 286 480 288 463 288C412 288 362 270 323 238L128 80V192L192 224V352L96 304L0 352V224L64 192V96C64 8 136 -64 224 -64H464C561 -64 640 15 640 112ZM496 168C509 168 520 157 520 144C520 131 509 120 496 120C483 120 472 131 472 144C472 157 483 168 496 168Z\" fill=\"currentColor\" transform=\"translate(0 448) scale(1 -1)\" />"}
+    />
+  ),
+);
+
+export const NarwhalIconThin = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 640 512"
+      html={"<path d=\"M630 413 581 243C580 244 580 244 579 245C616 212 640 165 640 112C640 15 561 -64 464 -64H224C136 -64 64 8 64 96V195L7 235L0 240V248V336V367C16 355 38 340 96 299L167 349C172 353 180 358 192 367C192 347 192 320 192 248V240L185 235L128 195V80L144 93L323 238C362 270 412 288 463 288C473 288 482 287 491 286L616 421L640 448L630 413ZM509 282C530 276 550 267 567 254L606 387L509 282ZM96 280 87 286 16 336V248L73 208L80 203V96C80 16 145 -48 224 -48H464C552 -48 624 24 624 112C624 200 552 272 463 272C416 272 370 256 333 226L138 68L112 46V203L119 208L176 248V336L105 286L96 280ZM480 144C480 153 487 160 496 160C505 160 512 153 512 144C512 135 505 128 496 128C487 128 480 135 480 144Z\" fill=\"currentColor\" transform=\"translate(0 448) scale(1 -1)\" />"}
+    />
+  ),
+);
+
+export const NasIconLight = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 512 512"
+      html={"<path d=\"M512 0H0V384H512V0ZM32 32H160V352H32V32ZM192 32H320V352H192V32ZM352 32H480V352H352V32ZM128 80H64V112H128V80ZM128 144H64V176H128V144ZM256 240C243 240 232 251 232 264C232 277 243 288 256 288C269 288 280 277 280 264C280 251 269 240 256 240ZM416 240C403 240 392 251 392 264C392 277 403 288 416 288C429 288 440 277 440 264C440 251 429 240 416 240Z\" fill=\"currentColor\" transform=\"translate(0 448) scale(1 -1)\" />"}
+    />
+  ),
+);
+
+export const NasIconRegular = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 512 512"
+      html={"<path d=\"M512 0H0V384H512V0ZM48 104V48H144V104H48ZM192 48H304V336H192V48ZM352 48H464V336H352V48ZM48 152H144V336H48V152ZM248 240C235 240 224 251 224 264C224 277 235 288 248 288C261 288 272 277 272 264C272 251 261 240 248 240ZM408 240C395 240 384 251 384 264C384 277 395 288 408 288C421 288 432 277 432 264C432 251 421 240 408 240Z\" fill=\"currentColor\" transform=\"translate(0 448) scale(1 -1)\" />"}
+    />
+  ),
+);
+
+export const NasIconSolid = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 512 512"
+      html={"<path d=\"M512 0H0V384H512V0ZM48 48H144V96H48V48ZM192 48H304V336H192V48ZM352 48H464V336H352V48ZM48 144H144V192H48V144ZM248 240C235 240 224 251 224 264C224 277 235 288 248 288C261 288 272 277 272 264C272 251 261 240 248 240ZM408 240C395 240 384 251 384 264C384 277 395 288 408 288C421 288 432 277 432 264C432 251 421 240 408 240Z\" fill=\"currentColor\" transform=\"translate(0 448) scale(1 -1)\" />"}
+    />
+  ),
+);
+
+export const NasIconThin = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 512 512"
+      html={"<path d=\"M512 0H0V384H512V0ZM16 16H496V368H16V16ZM448 64H176V320H448V64ZM128 80H64V96H128V80ZM192 80H304V304H192V80ZM320 80H432V304H320V80ZM128 144H64V160H128V144ZM248 240C239 240 232 247 232 256C232 265 239 272 248 272C257 272 264 265 264 256C264 247 257 240 248 240ZM376 240C367 240 360 247 360 256C360 265 367 272 376 272C385 272 392 265 392 256C392 247 385 240 376 240Z\" fill=\"currentColor\" transform=\"translate(0 448) scale(1 -1)\" />"}
+    />
+  ),
+);
+
+export const NestingDollsIconLight = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 640 512"
+      html={"<path d=\"M256 448C327 448 384 391 384 320V253C373 247 362 240 352 232V278C332 246 297 224 256 224C215 224 180 246 160 278V192H317C310 182 304 171 300 160H124C106 132 96 100 96 64C96 29 106 -4 124 -32H265C262 -41 257 -51 252 -64H108L103 -57C79 -23 64 19 64 64C64 112 80 157 108 192H128V320C128 391 185 448 256 448ZM464 224C535 224 592 167 592 96V16L624 -64H304L336 16V96C336 167 393 224 464 224ZM560 38C540 6 505 -16 464 -16C423 -16 388 6 368 38V10L366 4L351 -32H577L562 4L560 10V38ZM439 80H386C393 43 425 16 464 16C503 16 535 43 542 80H489L464 105L439 80ZM464 192C416 192 377 157 369 112H425L464 151L503 112H559C551 157 511 192 464 192ZM231 320H178C185 283 217 256 256 256C295 256 327 283 334 320H281L256 345L231 320ZM256 416C214 416 179 389 166 352H217L256 391L295 352H346C333 389 298 416 256 416Z\" fill=\"currentColor\" transform=\"translate(0 448) scale(1 -1)\" />"}
+    />
+  ),
+);
+
+export const NestingDollsIconRegular = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 640 512"
+      html={"<path d=\"M256 448C327 448 384 391 384 320V253C351 236 324 209 307 176H135C121 148 112 115 112 80C112 45 121 12 135 -16H272C263 -38 256 -54 252 -64H108L103 -56C80 -21 66 23 64 70V80C64 134 80 184 108 224H128V320C128 391 185 448 256 448ZM464 224C535 224 592 167 592 96V16L624 -64H304L336 16V96C336 167 393 224 464 224ZM432 96H386C385 91 384 85 384 80C384 36 420 0 464 0C508 0 544 36 544 80C544 85 544 91 542 96H496L464 128L432 96ZM224 336H176V328C181 287 215 256 256 256C300 256 336 292 336 336H288L256 368L224 336Z\" fill=\"currentColor\" transform=\"translate(0 448) scale(1 -1)\" />"}
+    />
+  ),
+);
+
+export const NestingDollsIconSolid = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 640 512"
+      html={"<path d=\"M307 176C295 152 288 125 288 96V25L252 -64H108C80 -33 64 14 64 56C64 98 80 145 108 176H307ZM464 224C535 224 592 167 592 96V16L624 -64H304L336 16V96C336 167 393 224 464 224ZM432 96H386C385 91 384 85 384 80C384 36 420 0 464 0C508 0 544 36 544 80C544 85 544 91 542 96H496L464 128L432 96ZM256 448C327 448 384 391 384 320V253C369 245 355 235 343 224H128V320C128 391 185 448 256 448ZM224 336H176V328C181 287 215 256 256 256C300 256 336 292 336 336H288L256 368L224 336Z\" fill=\"currentColor\" transform=\"translate(0 448) scale(1 -1)\" />"}
+    />
+  ),
+);
+
+export const NestingDollsIconThin = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 640 512"
+      html={"<path d=\"M256 448C323 448 378 396 384 331C384 330 384 329 384 328C384 327 384 327 384 326C384 324 384 322 384 320V253C379 250 373 247 368 243V320H352C348 271 306 232 256 232C206 232 165 271 160 320H144V208H328C324 203 320 198 317 192H116C94 160 80 114 80 72C80 30 94 -16 116 -48H259L252 -64H108L103 -57C79 -22 64 27 64 72C64 120 80 173 108 208H128V320C128 322 128 324 128 326C128 327 128 327 128 328C128 329 128 330 128 331C134 396 189 448 256 448ZM464 224C535 224 592 167 592 96V16L624 -64H304L336 16V96C336 167 393 224 464 224ZM352 13 351 10 328 -48H600L577 10L576 13V80H560C555 31 514 -8 464 -8C414 -8 372 31 368 80H352V13ZM439 84 437 80H384C388 40 423 8 464 8C505 8 540 39 544 80H491L489 84L464 128L439 84ZM464 208C402 208 352 158 352 96H427L457 148L464 160L471 148L501 96H576C576 158 526 208 464 208ZM231 324 229 320H176C180 280 215 248 256 248C297 248 332 279 336 320H283L281 324L256 368L231 324ZM256 432C200 432 153 390 145 336H219L249 388L256 400L263 388L293 336H367C359 390 312 432 256 432Z\" fill=\"currentColor\" transform=\"translate(0 448) scale(1 -1)\" />"}
+    />
+  ),
+);
+
+export const NetworkWiredIconLight = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 576 512"
+      html={"<path d=\"M352 384V288H224V384H352ZM224 416H192V256H272V208H0V176H144V128H64V-32H256V128H176V176H400V128H320V-32H512V128H432V176H576V208H304V256H384V416H224ZM96 96H224V0H96V96ZM480 96V0H352V96H480Z\" fill=\"currentColor\" transform=\"translate(0 448) scale(1 -1)\" />"}
+    />
+  ),
+);
+
+export const NetworkWiredIconRegular = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 576 512"
+      html={"<path d=\"M240 368V304H336V368H240ZM192 416H384V256H312V216H576V168H440V128H512V-32H320V128H392V168H184V128H256V-32H64V128H136V168H0V216H264V256H192V416ZM208 80H112V16H208V80ZM368 80V16H464V80H368Z\" fill=\"currentColor\" transform=\"translate(0 448) scale(1 -1)\" />"}
+    />
+  ),
+);
+
+export const NetworkWiredIconSolid = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 576 512"
+      html={"<path d=\"M328 360V312H248V360H328ZM248 416H192V256H256V224H0V160H128V128H64V-32H256V128H192V160H384V128H320V-32H512V128H448V160H576V224H320V256H384V416H248ZM120 72H200V24H120V72ZM456 72V24H376V72H456Z\" fill=\"currentColor\" transform=\"translate(0 448) scale(1 -1)\" />"}
+    />
+  ),
+);
+
+export const NetworkWiredIconThin = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 576 512"
+      html={"<path d=\"M368 400V272H208V400H368ZM208 416H192V256H280V200H0V184H152V128H64V-32H256V128H168V184H408V128H320V-32H512V128H424V184H576V200H296V256H384V416H208ZM80 112H240V-16H80V112ZM496 112V-16H336V112H496Z\" fill=\"currentColor\" transform=\"translate(0 448) scale(1 -1)\" />"}
+    />
+  ),
+);
+
+export const NeuterIconLight = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 384 512"
+      html={"<path d=\"M48 272C48 352 112 416 192 416C272 416 336 352 336 272C336 192 272 128 192 128C112 128 48 192 48 272ZM208 97C298 105 368 180 368 272C368 369 289 448 192 448C95 448 16 369 16 272C16 180 86 105 176 97V-64H208V97Z\" fill=\"currentColor\" transform=\"translate(0 448) scale(1 -1)\" />"}
+    />
+  ),
+);
+
+export const NeuterIconRegular = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 384 512"
+      html={"<path d=\"M64 272C64 343 121 400 192 400C263 400 320 343 320 272C320 201 263 144 192 144C121 144 64 201 64 272ZM216 98C302 109 368 183 368 272C368 369 289 448 192 448C95 448 16 369 16 272C16 183 82 109 168 98V-64H216V98Z\" fill=\"currentColor\" transform=\"translate(0 448) scale(1 -1)\" />"}
+    />
+  ),
+);
+
+export const NeuterIconSolid = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 384 512"
+      html={"<path d=\"M80 272C80 334 130 384 192 384C254 384 304 334 304 272C304 210 254 160 192 160C130 160 80 210 80 272ZM224 99C306 114 368 186 368 272C368 369 289 448 192 448C95 448 16 369 16 272C16 186 78 114 160 99V-96H224V99Z\" fill=\"currentColor\" transform=\"translate(0 448) scale(1 -1)\" />"}
+    />
+  ),
+);
+
+export const NeuterIconThin = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 384 512"
+      html={"<path d=\"M32 272C32 360 104 432 192 432C280 432 352 360 352 272C352 184 280 112 192 112C104 112 32 184 32 272ZM200 96C294 100 368 177 368 272C368 369 289 448 192 448C95 448 16 369 16 272C16 177 91 100 184 96V-64H200V96Z\" fill=\"currentColor\" transform=\"translate(0 448) scale(1 -1)\" />"}
+    />
+  ),
+);
+
+export const NewspaperIconLight = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 512 512"
+      html={"<path d=\"M96 416H512V-32H0V352H32V0H48C75 0 96 21 96 48V416ZM112 0H480V384H128V48C128 30 122 13 112 0ZM352 288H432V256H352V288ZM352 224H432V192H352V224ZM176 160H432V128H176V160ZM176 96H432V64H176V96ZM224 288V224H288V288H224ZM192 320H320V192H192V320Z\" fill=\"currentColor\" transform=\"translate(0 448) scale(1 -1)\" />"}
+    />
+  ),
+);
+
+export const NewspaperIconRegular = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 512 512"
+      html={"<path d=\"M96 416H512V-32H0V360H48V16H56C78 16 96 34 96 56V416ZM134 16H464V368H144V56C144 42 141 28 134 16ZM192 320H288V224H192V320ZM344 272H416V224H320V272H344ZM216 192H416V144H192V192H216ZM216 112H416V64H192V112H216Z\" fill=\"currentColor\" transform=\"translate(0 448) scale(1 -1)\" />"}
+    />
+  ),
+);
+
+export const NewspaperIconSolid = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 512 512"
+      html={"<path d=\"M0 -32V352H48V16H64C82 16 96 30 96 48V416H512V-32H0ZM160 352V224H288V352H160ZM448 80H160V32H448V80ZM160 176V128H448V176H160ZM448 272H336V224H448V272Z\" fill=\"currentColor\" transform=\"translate(0 448) scale(1 -1)\" />"}
+    />
+  ),
+);
+
+export const NewspaperIconThin = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 512 512"
+      html={"<path d=\"M96 416H512V-32H48C45 -32 43 -32 40 -32H0V320H16V-16H40C71 -16 96 9 96 40V416ZM85 -16H496V400H112V40C112 17 102 -3 85 -16ZM352 272H432V256H352V272ZM352 208H432V192H352V208ZM176 144H432V128H176V144ZM176 80H432V64H176V80ZM192 304V208H288V304H192ZM176 320H304V192H176V320Z\" fill=\"currentColor\" transform=\"translate(0 448) scale(1 -1)\" />"}
+    />
+  ),
+);
+
+export const NfcIconLight = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 448 512"
+      html={"<path d=\"M416 384V0H32V384H416ZM32 416H0V-32H448V416H32ZM96 320V64H352V320H208V237C189 231 176 213 176 192C176 165 198 144 224 144C251 144 272 165 272 192C272 213 259 231 240 237V288H320V96H128V288H160V320H96ZM224 176C215 176 208 183 208 192C208 201 215 208 224 208C233 208 240 201 240 192C240 183 233 176 224 176Z\" fill=\"currentColor\" transform=\"translate(0 448) scale(1 -1)\" />"}
+    />
+  ),
+);
+
+export const NfcIconRegular = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 448 512"
+      html={"<path d=\"M400 368V16H48V368H400ZM48 416H0V-32H448V416H48ZM264 192C264 205 258 217 248 224V272H304V112H144V272H160V320H96V64H352V320H200V224C190 217 184 205 184 192C184 170 202 152 224 152C246 152 264 170 264 192Z\" fill=\"currentColor\" transform=\"translate(0 448) scale(1 -1)\" />"}
+    />
+  ),
+);
+
+export const NfcIconSolid = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 448 512"
+      html={"<path d=\"M0 416H448V-32H0V416ZM64 352V32H384V352H200V234C186 225 176 210 176 192C176 165 198 144 224 144C251 144 272 165 272 192C272 210 262 225 248 234V304H336V80H112V304H152V352H64Z\" fill=\"currentColor\" transform=\"translate(0 448) scale(1 -1)\" />"}
+    />
+  ),
+);
+
+export const NfcIconThin = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 448 512"
+      html={"<path d=\"M432 400V-16H16V400H432ZM16 416H0V-32H448V416H16ZM80 336V48H368V336H216V239C193 235 176 216 176 192C176 165 198 144 224 144C251 144 272 165 272 192C272 216 255 235 232 239V320H352V64H96V320H160V336H80ZM224 160C206 160 192 174 192 192C192 210 206 224 224 224C242 224 256 210 256 192C256 174 242 160 224 160Z\" fill=\"currentColor\" transform=\"translate(0 448) scale(1 -1)\" />"}
+    />
+  ),
+);
+
+export const NfcLockIconLight = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 576 512"
+      html={"<path d=\"M448 384H64V0H304V-32H32V416H480V271C475 272 469 272 464 272C459 272 453 272 448 271V384ZM384 304V244C371 233 360 221 352 206V288H272V237C291 231 304 213 304 192C304 165 283 144 256 144C230 144 208 165 208 192C208 213 221 231 240 237V320H384V304ZM160 96H304V64H128V320H192V288H160V96ZM256 208C247 208 240 201 240 192C240 183 247 176 256 176C265 176 272 183 272 192C272 201 265 208 256 208ZM464 192C438 192 416 170 416 144V96H512V144C512 170 491 192 464 192ZM384 144C384 188 420 224 464 224C508 224 544 188 544 144V96H576V-96H352V96H384V144ZM544 64H384V-64H544V64Z\" fill=\"currentColor\" transform=\"translate(0 448) scale(1 -1)\" />"}
+    />
+  ),
+);
+
+export const NfcLockIconRegular = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 576 512"
+      html={"<path d=\"M432 368H80V16H304V-32H32V416H480V271C475 272 469 272 464 272C453 272 442 271 432 268V368ZM384 296V244C355 220 336 184 336 144V272H280V224C290 217 296 205 296 192C296 170 278 152 256 152C234 152 216 170 216 192C216 205 222 217 232 224V320H384V296ZM304 96V64H128V320H192V272H176V112H304V96ZM464 176C446 176 432 162 432 144V96H496V144C496 162 482 176 464 176ZM384 144C384 188 420 224 464 224C508 224 544 188 544 144V96H576V-96H352V96H384V144Z\" fill=\"currentColor\" transform=\"translate(0 448) scale(1 -1)\" />"}
+    />
+  ),
+);
+
+export const NfcLockIconSolid = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 576 512"
+      html={"<path d=\"M32 416H480V271C475 272 469 272 464 272C447 272 431 269 416 263V352H232V234C218 225 208 210 208 192C208 165 230 144 256 144C283 144 304 165 304 192C304 210 294 225 280 234V304H368V229C348 206 336 176 336 144H304V80H144V304H184V352H96V32H304V-32H32V416ZM464 176C446 176 432 162 432 144V96H496V144C496 162 482 176 464 176ZM384 144C384 188 420 224 464 224C508 224 544 188 544 144V96H576V-96H352V96H384V144Z\" fill=\"currentColor\" transform=\"translate(0 448) scale(1 -1)\" />"}
+    />
+  ),
+);
+
+export const NfcLockIconThin = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 576 512"
+      html={"<path d=\"M464 400H48V-16H304V-32H32V416H480V271C475 272 469 272 464 272V400ZM400 328V252C394 248 389 243 384 238V320H264V239C287 235 304 216 304 192C304 165 283 144 256 144C230 144 208 165 208 192C208 216 225 235 248 239V336H400V328ZM304 48H112V336H192V320H128V64H304V48ZM256 224C238 224 224 210 224 192C224 174 238 160 256 160C274 160 288 174 288 192C288 210 274 224 256 224ZM464 208C438 208 416 186 416 160V96H512V160C512 186 491 208 464 208ZM400 160C400 195 429 224 464 224C499 224 528 195 528 160V96H576V-96H352V96H400V160ZM368 -80H560V80H368V-80Z\" fill=\"currentColor\" transform=\"translate(0 448) scale(1 -1)\" />"}
+    />
+  ),
+);
+
+export const NfcMagnifyingGlassIconLight = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 512 512"
+      html={"<path d=\"M416 384H32V0H212C222 -12 233 -23 245 -32H0V416H448V236C438 244 428 250 416 256V384ZM352 304V272C350 272 347 272 344 272C336 272 328 271 320 270V288H240V237C241 237 241 237 241 237C217 218 198 192 187 162C180 170 176 181 176 192C176 213 190 231 208 237V320H352V304ZM181 64H96V320H160V288H128V96H176C177 85 178 74 181 64ZM344 16C393 16 432 55 432 104C432 153 393 192 344 192C295 192 256 153 256 104C256 55 295 16 344 16ZM344 -16C278 -16 224 38 224 104C224 170 278 224 344 224C410 224 464 170 464 104C464 76 455 51 440 31L507 -37L519 -48L496 -71L485 -59L417 8C397 -7 372 -16 344 -16Z\" fill=\"currentColor\" transform=\"translate(0 448) scale(1 -1)\" />"}
+    />
+  ),
+);
+
+export const NfcMagnifyingGlassIconRegular = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 576 512"
+      html={"<path d=\"M432 368H80V16H241C249 -2 261 -18 275 -32H33V416H481V231C466 240 450 247 433 251V368ZM432 368ZM384 296V256C368 255 352 252 336 246V272H280V224C283 222 285 220 287 218C266 202 250 180 239 156C226 163 216 176 216 192C216 205 223 217 232 224V320H384V296ZM224 88C224 80 225 72 226 64H128V320H192V272H176V112H226C225 104 224 96 224 88ZM392 16C432 16 464 48 464 88C464 128 432 160 392 160C353 160 320 128 320 88C320 48 353 16 392 16ZM392 -32C326 -32 272 22 272 88C272 154 326 208 392 208C459 208 512 154 512 88C512 63 505 41 493 22C540 -26 566 -52 570 -56L537 -90C533 -86 507 -60 459 -12C440 -25 417 -32 393 -32ZM392 -32Z\" fill=\"currentColor\" transform=\"translate(0 448) scale(1 -1)\" />"}
+    />
+  ),
+);
+
+export const NfcMagnifyingGlassIconSolid = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 576 512"
+      html={"<path d=\"M32 416H480V236C462 251 440 261 416 267V352H232V234C218 225 208 210 208 192C208 181 212 170 219 162C212 144 208 124 208 104C208 96 209 88 210 80H144V304H184V352H96V32H225C237 7 255 -15 278 -32H32V416ZM368 304V272C336 270 306 259 280 242V304H368ZM376 32C416 32 448 64 448 104C448 144 416 176 376 176C337 176 304 144 304 104C304 64 337 32 376 32ZM376 -16C310 -16 256 38 256 104C256 170 310 224 376 224C443 224 496 170 496 104C496 79 489 57 477 38C524 -10 550 -36 554 -40L520 -74C516 -70 491 -44 443 4C424 -9 401 -16 376 -16Z\" fill=\"currentColor\" transform=\"translate(0 448) scale(1 -1)\" />"}
+    />
+  ),
+);
+
+export const NfcMagnifyingGlassIconThin = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 512 512"
+      html={"<path d=\"M432 400H16V-16H227C233 -22 239 -27 246 -32H0V416H448V236C443 240 438 244 432 247V400ZM368 328V270C363 271 358 271 352 272V320H232V239C236 239 239 238 242 237C236 233 231 228 227 224C226 224 225 224 224 224C207 224 192 210 192 192C192 188 193 184 195 180C192 174 189 168 187 162C180 170 176 181 176 192C176 216 194 235 216 239V336H368V328ZM186 48H80V336H160V320H96V64H181C182 59 184 53 186 48ZM344 0C402 0 448 46 448 104C448 161 402 208 344 208C287 208 240 161 240 104C240 46 287 0 344 0ZM344 -16C278 -16 224 38 224 104C224 170 278 224 344 224C411 224 464 170 464 104C464 74 453 46 435 25L510 -51L516 -56L504 -68L499 -62L423 14C402 -5 375 -16 344 -16Z\" fill=\"currentColor\" transform=\"translate(0 448) scale(1 -1)\" />"}
+    />
+  ),
+);
+
+export const NfcPenIconLight = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 640 512"
+      html={"<path d=\"M480 384H96V0H285L280 -32H64V416H512V260L480 228V384ZM416 304V164L384 132V288H304V237C323 231 336 213 336 192C336 165 315 144 288 144C262 144 240 165 240 192C240 213 253 231 272 237V320H416V304ZM316 64H160V320H224V288H192V96H348L316 64ZM288 208C279 208 272 201 272 192C272 183 279 176 288 176C297 176 304 183 304 192C304 201 297 208 288 208ZM366 1 358 -58 417 -50 526 59 475 110 366 1ZM498 133 549 82 579 112 528 163 498 133ZM624 112 432 -80C372 -89 334 -94 320 -96C322 -82 327 -44 336 16L528 208L624 112Z\" fill=\"currentColor\" transform=\"translate(0 448) scale(1 -1)\" />"}
+    />
+  ),
+);
+
+export const NfcPenIconRegular = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 640 512"
+      html={"<path d=\"M464 368H112V16H290L282 -32H64V416H512V244L464 196V368ZM332 64H160V320H224V272H208V112H368V272H312V224C322 217 328 205 328 192C328 170 310 152 288 152C266 152 248 170 248 192C248 205 254 217 264 224V320H416V148L332 64ZM544 208 624 128 571 75 491 155 544 208ZM336 0 469 133 549 53 416 -80 320 -96 336 0Z\" fill=\"currentColor\" transform=\"translate(0 448) scale(1 -1)\" />"}
+    />
+  ),
+);
+
+export const NfcPenIconSolid = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 640 512"
+      html={"<path d=\"M64 416H512V244L448 180V352H264V234C250 225 240 210 240 192C240 165 262 144 288 144C315 144 336 165 336 192C336 210 326 225 312 234V304H400V132L348 80H176V304H216V352H128V32H300L291 23L282 -32H64V416ZM544 208 624 128 571 75 491 155 544 208ZM336 0 469 133 549 53 416 -80 320 -96 336 0Z\" fill=\"currentColor\" transform=\"translate(0 448) scale(1 -1)\" />"}
+    />
+  ),
+);
+
+export const NfcPenIconThin = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 640 512"
+      html={"<path d=\"M81 400H497V229L513 245V416H65V-32H282L284 -16H81V400ZM433 328V336H281V239C258 235 241 216 241 192C241 165 262 144 289 144C315 144 337 165 337 192C337 216 319 235 297 239V320H417V149L433 165V328ZM161 64V320H225V336H145V48H316L332 64H161ZM321 192C321 174 306 160 289 160C271 160 257 174 257 192C257 210 271 224 289 224C306 224 321 210 321 192ZM351 -8 494 135 552 78 409 -65 340 -77 352 -8ZM351 -8ZM602 128 563 89 505 146 544 185 602 128ZM533 197 337 0C326 -63 321 -95 321 -96C321 -96 353 -91 417 -80L613 117L625 128L613 139L556 197L545 208L533 197Z\" fill=\"currentColor\" transform=\"translate(0 448) scale(1 -1)\" />"}
+    />
+  ),
+);
+
+export const NfcSignalIconLight = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 576 512"
+      html={"<path d=\"M448 384H64V0H281C278 -10 276 -21 275 -32H32V416H480V199C469 196 458 193 448 188V384ZM384 304V153C373 144 362 135 352 125V288H272V237C291 231 304 213 304 192C304 166 283 144 256 144C230 144 208 166 208 192C208 213 221 231 240 237V320H384V304ZM307 64H128V320H192V288H160V96H327C320 86 313 75 307 64ZM256 208C247 208 240 201 240 192C240 183 247 176 256 176C265 176 272 183 272 192C272 201 265 208 256 208ZM560 160H576V128H560C445 128 352 35 352 -80V-96H320V-80C320 52 428 160 560 160ZM544 -32C562 -32 576 -46 576 -64C576 -82 562 -96 544 -96C526 -96 512 -82 512 -64C512 -46 526 -32 544 -32ZM576 64V32H560C498 32 448 -18 448 -80V-96H416V-80C416 -1 481 64 560 64H576Z\" fill=\"currentColor\" transform=\"translate(0 448) scale(1 -1)\" />"}
+    />
+  ),
+);
+
+export const NfcSignalIconRegular = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 576 512"
+      html={"<path d=\"M432 368H80V16H286C281 1 277 -16 275 -32H32V416H480V199C463 195 447 189 432 182V368ZM307 64H128V320H192V272H176V112H336V272H280V224C290 217 296 205 296 192C296 170 278 152 256 152C234 152 216 170 216 192C216 205 222 217 232 224V320H384V153C352 129 326 99 307 64ZM552 160H576V112H552C450 112 368 30 368 -72V-96H320V-72C320 56 424 160 552 160ZM544 -32C562 -32 576 -46 576 -64C576 -82 562 -96 544 -96C526 -96 512 -82 512 -64C512 -46 526 -32 544 -32ZM576 64V16H552C503 16 464 -23 464 -72V-96H416V-72C416 3 477 64 552 64H576Z\" fill=\"currentColor\" transform=\"translate(0 448) scale(1 -1)\" />"}
+    />
+  ),
+);
+
+export const NfcSignalIconSolid = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 576 512"
+      html={"<path d=\"M32 416H480V199C457 193 436 184 416 173V352H232V234C218 225 208 210 208 192C208 165 230 144 256 144C283 144 304 165 304 192C304 210 294 225 280 234V304H368V140C348 122 331 102 316 80H144V304H184V352H96V32H292C284 12 278 -10 275 -32H32V416ZM552 160H576V112H552C450 112 368 30 368 -72V-96H320V-72C320 56 424 160 552 160ZM544 -32C562 -32 576 -46 576 -64C576 -82 562 -96 544 -96C526 -96 512 -82 512 -64C512 -46 526 -32 544 -32ZM576 64V16H552C503 16 464 -23 464 -72V-96H416V-72C416 3 477 64 552 64H576Z\" fill=\"currentColor\" transform=\"translate(0 448) scale(1 -1)\" />"}
+    />
+  ),
+);
+
+export const NfcSignalIconThin = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 576 512"
+      html={"<path d=\"M464 400H48V-16H277C276 -21 275 -27 275 -32H32V416H480V199C475 198 469 196 464 194V400ZM400 328V164C395 160 389 157 384 153V320H264V239C287 235 304 216 304 192C304 165 283 144 256 144C230 144 208 165 208 192C208 216 225 235 248 239V336H400V328ZM299 48H112V336H192V320H128V64H307C304 59 301 53 298 48ZM299 48ZM256 224C238 224 224 210 224 192C224 174 238 160 256 160C274 160 288 174 288 192C288 210 274 224 256 224ZM568 160H576V144H568C440 144 336 40 336 -88V-96H320V-88C320 49 431 160 568 160ZM528 -64C528 -73 535 -80 544 -80C553 -80 560 -73 560 -64C560 -55 553 -48 544 -48C535 -48 528 -55 528 -64ZM576 -64C576 -82 562 -96 544 -96C526 -96 512 -82 512 -64C512 -46 526 -32 544 -32C562 -32 576 -46 576 -64ZM576 64V48H568C493 48 432 -13 432 -88V-96H416V-88C416 -4 484 64 568 64H576Z\" fill=\"currentColor\" transform=\"translate(0 448) scale(1 -1)\" />"}
+    />
+  ),
+);
+
+export const NfcSlashIconLight = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 576 512"
+      html={"<path d=\"M36 467 24 479 2 456 13 445 541 -83 552 -95 575 -72 563 -61 512 -9V416H87L36 467ZM119 384H480V23L416 87V320H272V237C271 237 269 236 268 235L119 384ZM384 119 332 171C335 177 336 184 336 192C336 213 323 231 304 237V288H384V119ZM64 325V-32H421L389 0H96V293L64 325ZM160 229V64H325L293 96H192V197L160 229Z\" fill=\"currentColor\" transform=\"translate(0 448) scale(1 -1)\" />"}
+    />
+  ),
+);
+
+export const NfcSlashIconRegular = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 576 512"
+      html={"<path d=\"M49 465 32 482 -2 448 15 431 527 -81 544 -98 578 -64C572 -58 550 -36 512 2V416H98L49 465ZM146 368H464V50L416 98V320H264V250L146 368ZM368 146 328 186C328 188 328 190 328 192C328 205 322 217 312 224V272H368V146ZM112 266 64 314V-32H410L362 16H112V266ZM314 64 266 112H208V170L160 218V64H314Z\" fill=\"currentColor\" transform=\"translate(0 448) scale(1 -1)\" />"}
+    />
+  ),
+);
+
+export const NfcSlashIconSolid = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 576 512"
+      html={"<path d=\"M49 465 32 482 -2 448 15 431 527 -81 544 -98 578 -64C572 -58 550 -36 512 2V416H98L49 465ZM162 352H216V304H210L162 352ZM264 250V352H448V66L400 114V304H312V202L264 250ZM176 80H298L176 202V80ZM128 56V250L64 314V-32H410L346 32H128V56Z\" fill=\"currentColor\" transform=\"translate(0 448) scale(1 -1)\" />"}
+    />
+  ),
+);
+
+export const NfcSlashIconThin = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 576 512"
+      html={"<path d=\"M22 470 16 475 5 464 10 458 555 -86 560 -91 572 -80 566 -74 512 -21V416H75L22 470ZM91 400H496V-5L432 59V336H280V239C273 238 266 235 260 231L171 320H224V336H155L91 400ZM416 75 327 164C333 172 336 182 336 192C336 216 319 235 296 239V320H416V75ZM316 176 272 219C277 222 282 224 288 224C306 224 320 210 320 192C320 186 319 180 316 176ZM353 48 337 64H160V241L144 257V48H353ZM80 -16V321L64 337V-32H433L417 -16H80Z\" fill=\"currentColor\" transform=\"translate(0 448) scale(1 -1)\" />"}
+    />
+  ),
+);
+
+export const NfcSymbolIconLight = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 512 512"
+      html={"<path d=\"M146 408 137 416 127 410C51 366 0 286 0 192C0 101 48 22 120 -23L133 -32L150 -5L137 4C74 43 32 113 32 192C32 270 72 337 133 376L309 212L321 201L343 225L331 236L146 408ZM367 -24 376 -32 386 -26C462 17 513 98 513 192C513 283 465 362 393 407L379 416L362 388L376 380C439 341 481 272 481 192C481 114 441 47 380 7L203 172L191 183L170 159L181 148L367 -24Z\" fill=\"currentColor\" transform=\"translate(0 448) scale(1 -1)\" />"}
+    />
+  ),
+);
+
+export const NfcSymbolIconRegular = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 512 512"
+      html={"<path d=\"M142 422 155 409 344 233 362 217 329 182 312 198 136 362C83 325 48 262 48 192C48 116 89 48 150 13L126 -29C51 15 0 99 0 192C0 285 51 369 126 413L142 422ZM464 192C464 268 423 336 362 371L386 413C461 369 512 285 512 192C512 99 461 15 386 -29L370 -38L357 -26L168 150L150 167L183 202L200 186L376 22C429 59 464 122 464 192Z\" fill=\"currentColor\" transform=\"translate(0 448) scale(1 -1)\" />"}
+    />
+  ),
+);
+
+export const NfcSymbolIconSolid = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 512 512"
+      html={"<path d=\"M163 408 146 423 126 412C50 368 0 285 0 192C0 99 50 16 126 -28L158 28C102 60 64 122 64 192C64 253 94 309 139 344L299 200L323 179L365 226L341 248L163 408ZM349 -24 366 -39 386 -28C462 16 512 99 512 192C512 285 462 368 386 412L354 356C410 324 448 262 448 192C448 131 419 75 373 40L213 184L190 205L147 158L171 136L349 -24Z\" fill=\"currentColor\" transform=\"translate(0 448) scale(1 -1)\" />"}
+    />
+  ),
+);
+
+export const NfcSymbolIconThin = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 512 512"
+      html={"<path d=\"M377 -26 381 -30 387 -27C462 17 513 98 513 192C513 286 462 371 387 415L378 401C449 360 497 280 497 192C497 106 451 31 384 -11L198 166L192 171L181 160L187 154L377 -26ZM138 411 134 415 128 412C52 368 0 286 0 192C0 98 52 13 128 -31L136 -17C64 24 16 103 16 192C16 278 62 353 131 395L315 218L320 213L331 224L326 230L138 410ZM138 411Z\" fill=\"currentColor\" transform=\"translate(0 448) scale(1 -1)\" />"}
+    />
+  ),
+);
+
+export const NfcTrashIconLight = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 576 512"
+      html={"<path d=\"M64 384H448V272H480V416H32V-32H307L305 0H64V384ZM384 304V320H240V237C221 231 208 213 208 192C208 165 230 144 256 144C262 144 267 145 272 147V288H352V272H384V304ZM160 96V288H192V320H128V64H272V96H160ZM393 224C393 223 385 207 369 176H320V144H576V176H527C511 207 503 223 503 224H393ZM413 192H483L491 176H405L413 192ZM345 112 360 -96H536L551 112H519L506 -64H390L377 112H345Z\" fill=\"currentColor\" transform=\"translate(0 448) scale(1 -1)\" />"}
+    />
+  ),
+);
+
+export const NfcTrashIconRegular = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 576 512"
+      html={"<path d=\"M80 368H432V272H480V416H32V-32H307L303 16H80V368ZM384 272V320H232V224C222 217 216 205 216 192C216 170 234 152 256 152C262 152 267 153 272 155V272H384ZM272 96V112H176V272H192V320H128V64H272V96ZM393 224C389 216 384 205 377 192H320V144H576V192H519C512 205 507 216 503 224H393ZM360 -96H536L552 112H344L360 -96Z\" fill=\"currentColor\" transform=\"translate(0 448) scale(1 -1)\" />"}
+    />
+  ),
+);
+
+export const NfcTrashIconSolid = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 576 512"
+      html={"<path d=\"M480 416H32V-32H307L302 32H96V352H184V304H144V80H272V147C267 145 262 144 256 144C230 144 208 165 208 192C208 210 218 225 232 234V352H416V272H480V416ZM368 272V304H280V240H348L364 272H368ZM393 224C389 216 384 205 377 192H320V144H576V192H519C512 205 507 216 503 224H393ZM360 -96H536L552 112H344L360 -96Z\" fill=\"currentColor\" transform=\"translate(0 448) scale(1 -1)\" />"}
+    />
+  ),
+);
+
+export const NfcTrashIconThin = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 576 512"
+      html={"<path d=\"M48 400H464V272H480V416H32V-32H307L306 -16H48V400ZM400 272V336H248V239C225 235 208 216 208 192C208 165 230 144 256 144C262 144 267 145 272 147V164C267 161 262 160 256 160C238 160 224 174 224 192C224 210 238 224 256 224C262 224 267 222 272 220V237C269 238 267 239 264 239V320H384V272H400ZM301 64H128V320H192V336H112V48H302L301 64ZM395 224 393 220 371 176H320V160H576V176H525L503 220L501 224H395ZM389 176 405 208H491L507 176H389ZM344 128 360 -96H536L552 128H536L521 -80H375L360 128H344Z\" fill=\"currentColor\" transform=\"translate(0 448) scale(1 -1)\" />"}
+    />
+  ),
+);
+
+export const NigiriIconLight = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 576 512"
+      html={"<path d=\"M282 210 542 123 576 112C573 129 566 167 556 225C540 317 460 384 367 384H209C116 384 36 317 20 225C10 167 3 129 0 112L35 124L282 210ZM41 160 52 220C64 290 121 342 190 351L86 176L41 160ZM271 240 133 192 228 352H339L273 240H271ZM307 235 376 352C410 350 441 337 466 317L399 204L307 235ZM430 194 490 294C507 274 519 248 524 220L535 159L430 194ZM32 89C36 39 77 0 128 0C147 0 165 6 180 15C195 6 213 0 232 0C253 0 272 7 288 18C304 7 323 0 344 0C363 0 381 6 396 15C411 6 429 0 448 0C499 0 540 39 544 89L512 99V96C512 61 483 32 448 32C435 32 423 36 413 42L396 53L379 42C369 36 357 32 344 32C330 32 317 36 307 44L288 57L269 44C259 36 246 32 232 32C219 32 207 36 197 42L180 53L163 42C153 36 141 32 128 32C93 32 64 61 64 96V100L32 89Z\" fill=\"currentColor\" transform=\"translate(0 448) scale(1 -1)\" />"}
+    />
+  ),
+);
+
+export const NigiriIconRegular = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 576 512"
+      html={"<path d=\"M251 384H353L230 176L102 131L251 384ZM398 381C428 376 455 364 479 347L371 164L286 192L398 381ZM576 96 410 151 509 319C532 293 549 260 555 224L576 96ZM21 224C36 314 114 381 205 384L44 111L0 96L21 224ZM542 57C535 24 507 0 472 0C456 0 440 6 428 15C416 6 401 0 384 0C366 0 349 7 336 18C323 7 307 0 288 0C270 0 253 7 240 18C227 7 211 0 192 0C176 0 160 6 148 15C136 6 121 0 104 0C70 0 41 24 34 57L80 73V72C80 59 91 48 104 48C110 48 115 50 119 53L148 76L177 53C182 50 187 48 192 48C198 48 204 50 208 54L240 83L272 54C276 50 282 48 288 48C294 48 300 50 304 54L336 83L368 54C372 50 378 48 384 48C390 48 395 50 399 53L428 76L457 53C462 50 467 48 472 48C485 48 496 59 496 72L542 57Z\" fill=\"currentColor\" transform=\"translate(0 448) scale(1 -1)\" />"}
+    />
+  ),
+);
+
+export const NigiriIconSolid = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 576 512"
+      html={"<path d=\"M480 128 410 151 509 319C532 293 549 260 555 224L576 96C535 110 503 120 480 128ZM398 381C428 376 455 364 479 347L371 164L286 192L398 381ZM353 384 230 176 102 131 251 384H353ZM21 224C36 314 114 381 205 384L44 111L0 96L21 224ZM96 0C63 0 36 25 32 56L282 143L544 56C540 24 513 0 480 0C461 0 444 8 432 22C420 8 403 0 384 0C365 0 348 8 336 22C324 8 307 0 288 0C269 0 252 8 240 22C228 8 211 0 192 0C173 0 156 8 144 22C132 8 115 0 96 0Z\" fill=\"currentColor\" transform=\"translate(0 448) scale(1 -1)\" />"}
+    />
+  ),
+);
+
+export const NigiriIconThin = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 576 512"
+      html={"<path d=\"M328 384H367C460 384 540 317 556 225L573 130L576 112L559 118L282 210L17 118L0 112L3 130L20 225C36 317 116 384 209 384H328C328 384 328 384 328 384ZM271 252 267 245 253 253 257 260 315 368H209C208 368 206 368 204 368L111 220L107 213L93 221L97 228L185 366C110 356 49 298 36 223L21 136L277 225L282 227L287 225L556 136L540 223C533 266 510 303 477 329L415 220L411 213L397 221L401 228L464 338C436 357 403 368 367 368H333L271 252ZM128 0C77 0 36 39 32 89L48 95C49 51 84 16 128 16C144 16 159 21 171 29L180 34L189 29C201 21 216 16 232 16C249 16 266 22 279 31L288 38L297 31C310 22 327 16 344 16C360 16 375 21 387 29L396 34L405 29C417 21 432 16 448 16C492 16 527 51 528 94L544 89C540 39 499 0 448 0C429 0 411 6 396 15C381 6 363 0 344 0C323 0 304 7 288 18C272 7 253 0 232 0C213 0 195 6 180 15C165 6 147 0 128 0Z\" fill=\"currentColor\" transform=\"translate(0 448) scale(1 -1)\" />"}
+    />
+  ),
+);
+
+export const NonBinaryIconLight = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 384 512"
+      html={"<path d=\"M183 -64C90 -59 16 18 16 112V121C21 209 89 279 176 287V341L103 298L87 326L160 368L87 410L103 438L176 396V480H208V396L281 438L297 410L224 368L297 326L281 298L208 340V287C295 279 363 209 368 121V112C368 15 289 -64 192 -64H183ZM192 -32C272 -32 336 32 336 112C336 192 272 256 192 256C112 256 48 192 48 112C48 32 112 -32 192 -32Z\" fill=\"currentColor\" transform=\"translate(0 448) scale(1 -1)\" />"}
+    />
+  ),
+);
+
+export const NonBinaryIconRegular = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 384 512"
+      html={"<path d=\"M183 -80C90 -75 16 2 16 96V105C21 190 85 259 168 270V318L93 275L69 317L144 360L69 403L93 445L168 402V480H216V401L291 445L315 403L240 360L315 317L291 275L216 318V270C299 259 364 190 368 105V96C368 -1 289 -80 192 -80H183ZM192 -32C263 -32 320 25 320 96C320 167 263 224 192 224C121 224 64 167 64 96C64 25 121 -32 192 -32Z\" fill=\"currentColor\" transform=\"translate(0 448) scale(1 -1)\" />"}
+    />
+  ),
+);
+
+export const NonBinaryIconSolid = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 384 512"
+      html={"<path d=\"M192 -96C95 -96 16 -17 16 80C16 166 78 238 160 253V300C123 282 97 269 82 261L53 318C71 327 93 338 121 352C93 366 71 377 53 386L82 443C97 435 123 422 160 404V480H224V404C261 422 287 435 302 443L331 386C314 377 291 366 264 352L331 318L302 261C287 269 261 282 224 300V253C306 238 368 166 368 80C368 -17 289 -96 192 -96ZM192 -32C254 -32 304 18 304 80C304 142 254 192 192 192C130 192 80 142 80 80C80 18 130 -32 192 -32Z\" fill=\"currentColor\" transform=\"translate(0 448) scale(1 -1)\" />"}
+    />
+  ),
+);
+
+export const NonBinaryIconThin = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 384 512"
+      html={"<path d=\"M183 -64C90 -59 16 18 16 112V121C21 211 94 284 184 288V362L106 317L98 331L176 376L98 421L106 435L184 390V480H200V390L278 435L286 421L208 376L286 331L278 317L200 362V288H201C291 283 363 211 368 121V112C368 15 289 -64 192 -64H183ZM192 -48C280 -48 352 24 352 112C352 200 280 272 192 272C104 272 32 200 32 112C32 24 104 -48 192 -48Z\" fill=\"currentColor\" transform=\"translate(0 448) scale(1 -1)\" />"}
+    />
+  ),
+);
+
+export const NorwegianKroneSignIconLight = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 512 512"
+      html={"<path d=\"M96 408V424H64V-32H96V104L139 140L259 -25L269 -38L294 -20L285 -7L163 161L282 260L295 270L274 294L262 284L96 146V408ZM464 256H496V288H464C434 288 405 276 384 254V288H352V-32H384V176C384 193 390 210 400 224C415 244 439 256 464 256Z\" fill=\"currentColor\" transform=\"translate(0 448) scale(1 -1)\" />"}
+    />
+  ),
+);
+
+export const NorwegianKroneSignIconRegular = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 512 512"
+      html={"<path d=\"M96 408V432H48V-32H96V85L140 124L244 -22L258 -42L297 -14L284 6L177 155L272 238L290 253L258 290L240 274L96 149V408ZM448 240H488V288H448C422 288 397 279 376 264V288H328V-32H376V168C376 184 381 199 390 211C404 229 425 240 448 240Z\" fill=\"currentColor\" transform=\"translate(0 448) scale(1 -1)\" />"}
+    />
+  ),
+);
+
+export const NorwegianKroneSignIconSolid = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 512 512"
+      html={"<path d=\"M112 400V432H48V-32H112V82L141 108C212 7 248 -44 248 -45L301 -8L282 18L189 152C259 215 296 249 301 254L258 301L234 280L112 168V400ZM448 224H496V288H448C425 288 403 282 384 271V288H320V-32H384V160C384 174 389 187 397 198C409 214 428 224 448 224Z\" fill=\"currentColor\" transform=\"translate(0 448) scale(1 -1)\" />"}
+    />
+  ),
+);
+
+export const NorwegianKroneSignIconThin = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 448 512"
+      html={"<path d=\"M48 408V416H32V-32H48V108L105 154L242 -29L246 -35L259 -26L254 -19L117 164L245 266L251 271L241 283L235 278L48 129V408ZM320 280H304V-32H320V168C320 192 329 214 346 230C362 247 384 256 408 256H448V272H408C380 272 354 261 334 242C329 236 324 230 320 224V280Z\" fill=\"currentColor\" transform=\"translate(0 448) scale(1 -1)\" />"}
+    />
+  ),
+);
+
+export const NoseIconLight = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 448 512"
+      html={"<path d=\"M179 455 189 442 445 114 448 110V-64H0V40C0 106 54 160 120 160H128V128H120C71 128 32 89 32 40V-32H96V-24C96 16 128 48 168 48C208 48 240 16 240 -24V-32H416V99L163 422L154 435L179 455ZM208 -32V-24C208 -2 190 16 168 16C146 16 128 -2 128 -24V-32H208Z\" fill=\"currentColor\" transform=\"translate(0 448) scale(1 -1)\" />"}
+    />
+  ),
+);
+
+export const NoseIconRegular = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 448 512"
+      html={"<path d=\"M180 466 195 447 443 127 448 120V-64H0V32C0 111 65 176 144 176H160V128H144C91 128 48 85 48 32V-16H112V0C112 44 148 80 192 80C236 80 272 44 272 0V-16H400V104L157 417L142 436L180 466ZM224 -16V0C224 18 210 32 192 32C174 32 160 18 160 0V-16H224Z\" fill=\"currentColor\" transform=\"translate(0 448) scale(1 -1)\" />"}
+    />
+  ),
+);
+
+export const NoseIconSolid = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 448 512"
+      html={"<path d=\"M448 -64V80L176 448H64V198C82 205 100 208 120 208H160V160H120C54 160 0 106 0 40V-64H96C96 -20 132 16 176 16C220 16 256 -20 256 -64H448Z\" fill=\"currentColor\" transform=\"translate(0 448) scale(1 -1)\" />"}
+    />
+  ),
+);
+
+export const NoseIconThin = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 448 512"
+      html={"<path d=\"M169 451 174 445 446 109 448 107V-64H0V32C0 103 57 160 128 160V144C66 144 16 94 16 32V-48H112V-24C112 11 141 40 176 40C211 40 240 11 240 -24V-48H432V101L162 435L157 441L169 451ZM224 -48V-24C224 2 203 24 176 24C150 24 128 2 128 -24V-48H224Z\" fill=\"currentColor\" transform=\"translate(0 448) scale(1 -1)\" />"}
+    />
+  ),
+);
+
+export const NotEqualIconLight = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 448 512"
+      html={"<path d=\"M116 64 49 -32H88L155 64H448V96H177L310 288H448V320H332L399 416H360L293 320H0V288H271L138 96H0V64H116Z\" fill=\"currentColor\" transform=\"translate(0 448) scale(1 -1)\" />"}
+    />
+  ),
+);
+
+export const NotEqualIconRegular = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 448 512"
+      html={"<path d=\"M108 64 43 -32H101L166 64H448V112H199L307 272H448V320H340L405 416H347L282 320H0V272H249L141 112H0V64H108Z\" fill=\"currentColor\" transform=\"translate(0 448) scale(1 -1)\" />"}
+    />
+  ),
+);
+
+export const NotEqualIconSolid = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 448 512"
+      html={"<path d=\"M100 64 37 -30 36 -32H113L177 64H448V128H220L305 256H448V320H348L411 414L412 416H335L271 320H0V256H228L143 128H0V64H100Z\" fill=\"currentColor\" transform=\"translate(0 448) scale(1 -1)\" />"}
+    />
+  ),
+);
+
+export const NotEqualIconThin = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 448 512"
+      html={"<path d=\"M124 64 57 -32H76L144 64H448V80H155L313 304H448V320H324L392 416H372L304 320H0V304H293L135 80H0V64H124Z\" fill=\"currentColor\" transform=\"translate(0 448) scale(1 -1)\" />"}
+    />
+  ),
+);
+
+export const NotdefIconLight = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 384 512"
+      html={"<path d=\"M0 448H384V-64H0V448ZM32 -5 172 192 32 388V-5ZM52 -32H332L192 164L52 -32ZM212 192 352 -5V388L212 192ZM332 416H52L192 219L332 416Z\" fill=\"currentColor\" transform=\"translate(0 448) scale(1 -1)\" />"}
+    />
+  ),
+);
+
+export const NotdefIconRegular = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 384 512"
+      html={"<path d=\"M0 448H384V-64H0V448ZM48 26 163 192 48 358V26ZM77 -16H307L192 150L77 -16ZM221 192 336 26V358L221 192ZM307 400H77L192 234L307 400Z\" fill=\"currentColor\" transform=\"translate(0 448) scale(1 -1)\" />"}
+    />
+  ),
+);
+
+export const NotdefIconSolid = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 384 512"
+      html={"<path d=\"M0 448H384V-64H0V448ZM64 58 154 192 64 326V58ZM103 0H282L192 134L103 0ZM231 192 320 58V326L231 192ZM282 384H103L192 250L282 384Z\" fill=\"currentColor\" transform=\"translate(0 448) scale(1 -1)\" />"}
+    />
+  ),
+);
+
+export const NotdefIconThin = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 384 512"
+      html={"<path d=\"M0 448H384V-64H0V448ZM16 -35 182 192 16 418V-35ZM26 -48H358L192 178L26 -48ZM202 192 368 -35V418L202 192ZM358 432H26L192 205L358 432Z\" fill=\"currentColor\" transform=\"translate(0 448) scale(1 -1)\" />"}
+    />
+  ),
+);
+
+export const NoteIconLight = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 448 512"
+      html={"<path d=\"M32 0H256V160H416V384H32V0ZM288 13 403 128H288V13ZM288 -32H0V416H448V128L288 -32ZM128 320V272H80V320H128ZM80 216H128V168H80V216ZM128 112V64H80V112H128Z\" fill=\"currentColor\" transform=\"translate(0 448) scale(1 -1)\" />"}
+    />
+  ),
+);
+
+export const NoteIconRegular = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 448 512"
+      html={"<path d=\"M48 16H240V176H400V368H48V16ZM288 36 380 128H288V36ZM288 -32H0V416H448V128L288 -32ZM128 320V272H80V320H128ZM80 216H128V168H80V216ZM128 112V64H80V112H128Z\" fill=\"currentColor\" transform=\"translate(0 448) scale(1 -1)\" />"}
+    />
+  ),
+);
+
+export const NoteIconSolid = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 448 512"
+      html={"<path d=\"M0 -32H304L448 112V416H0V-32ZM272 26V144H390L272 26ZM112 336V288H64V336H112ZM64 216H112V168H64V216ZM112 96V48H64V96H112Z\" fill=\"currentColor\" transform=\"translate(0 448) scale(1 -1)\" />"}
+    />
+  ),
+);
+
+export const NoteIconThin = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 448 512"
+      html={"<path d=\"M272 -16V144H432V400H16V-16H272ZM288 -9 425 128H288V-9ZM288 -32H0V416H448V128L288 -32ZM128 320V288H96V320H128ZM96 96H128V64H96V96ZM128 208V176H96V208H128Z\" fill=\"currentColor\" transform=\"translate(0 448) scale(1 -1)\" />"}
+    />
+  ),
+);
+
+export const NoteMedicalIconLight = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 448 512"
+      html={"<path d=\"M32 0V384H416V141L275 0H32ZM32 -32H288L448 128V416H0V-32H32ZM192 288H176V240H128V144H176V96H272V144H320V240H272V288H192ZM208 208V256H240V208H288V176H240V128H208V176H160V208H208Z\" fill=\"currentColor\" transform=\"translate(0 448) scale(1 -1)\" />"}
+    />
+  ),
+);
+
+export const NoteMedicalIconRegular = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 448 512"
+      html={"<path d=\"M48 16V368H400V148L268 16H48ZM48 -32H288L448 128V416H0V-32H48ZM192 280V224H136V160H192V104H256V160H312V224H256V280H192Z\" fill=\"currentColor\" transform=\"translate(0 448) scale(1 -1)\" />"}
+    />
+  ),
+);
+
+export const NoteMedicalIconSolid = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 448 512"
+      html={"<path d=\"M304 -32H0V416H448V112L304 -32ZM192 288V224H128V160H192V96H256V160H320V224H256V288H192Z\" fill=\"currentColor\" transform=\"translate(0 448) scale(1 -1)\" />"}
+    />
+  ),
+);
+
+export const NoteMedicalIconThin = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 448 512"
+      html={"<path d=\"M16 -16V400H432V135L281 -16H16ZM16 -32H288L448 128V416H0V-32H16ZM192 288H184V232H128V152H184V96H264V152H320V232H264V288H192ZM200 224V272H248V216H304V168H248V112H200V168H144V216H200V224Z\" fill=\"currentColor\" transform=\"translate(0 448) scale(1 -1)\" />"}
+    />
+  ),
+);
+
+export const NoteStickyIconLight = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 448 512"
+      html={"<path d=\"M256 0H32V384H416V160H256V0ZM403 128 288 13V128H403ZM32 -32H288L448 128V416H0V-32H32Z\" fill=\"currentColor\" transform=\"translate(0 448) scale(1 -1)\" />"}
+    />
+  ),
+);
+
+export const NoteStickyIconRegular = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 448 512"
+      html={"<path d=\"M240 16H48V368H400V176H240V16ZM380 128 288 36V128H380ZM48 -32H288L448 128V416H0V-32H48Z\" fill=\"currentColor\" transform=\"translate(0 448) scale(1 -1)\" />"}
+    />
+  ),
+);
+
+export const NoteStickyIconSolid = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 448 512"
+      html={"<path d=\"M304 -32H0V416H448V112L304 -32ZM390 144H272V26L390 144Z\" fill=\"currentColor\" transform=\"translate(0 448) scale(1 -1)\" />"}
+    />
+  ),
+);
+
+export const NoteStickyIconThin = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 448 512"
+      html={"<path d=\"M16 -16V400H432V144H272V-16H16ZM425 128 288 -9V128H425ZM16 -32H288L448 128V416H0V-32H16Z\" fill=\"currentColor\" transform=\"translate(0 448) scale(1 -1)\" />"}
+    />
+  ),
+);
+
+export const NotebookIconLight = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 512 512"
+      html={"<path d=\"M224 -32H448V416H224V-32ZM192 -32V416H96V336H144V304H96V208H144V176H96V80H144V48H96V-32H192ZM192 -64H64V48H0V80H64V176H0V208H64V304H0V336H64V448H480V-64H192Z\" fill=\"currentColor\" transform=\"translate(0 448) scale(1 -1)\" />"}
+    />
+  ),
+);
+
+export const NotebookIconRegular = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 512 512"
+      html={"<path d=\"M224 400H432V-16H224V400ZM176 400V-16H112V400H176ZM64 32V-64H480V448H64V352H0V304H64V216H0V168H64V80H0V32H64Z\" fill=\"currentColor\" transform=\"translate(0 448) scale(1 -1)\" />"}
+    />
+  ),
+);
+
+export const NotebookIconSolid = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 512 512"
+      html={"<path d=\"M64 448V344H0V296H64V216H0V168H64V88H0V40H64V-64H176V448H64ZM480 448H224V-64H480V448Z\" fill=\"currentColor\" transform=\"translate(0 448) scale(1 -1)\" />"}
+    />
+  ),
+);
+
+export const NotebookIconThin = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 512 512"
+      html={"<path d=\"M208 432H464V-48H208V432ZM192 432V-48H80V56H128V72H80V184H128V200H80V312H128V328H80V432H192ZM64 56V-64H480V448H64V328H0V312H64V200H0V184H64V72H0V56H64Z\" fill=\"currentColor\" transform=\"translate(0 448) scale(1 -1)\" />"}
+    />
+  ),
+);
+
+export const NotesIconLight = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 512 512"
+      html={"<path d=\"M320 64H128V416H480V224H320V64ZM467 192 352 77V192H467ZM128 32H352L512 192V448H96V32H128ZM32 352H0V-64H352V-32H32V352ZM232 360H184V312H232V360ZM184 264V216H232V264H184ZM232 168H184V120H232V168Z\" fill=\"currentColor\" transform=\"translate(0 448) scale(1 -1)\" />"}
+    />
+  ),
+);
+
+export const NotesIconRegular = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 512 512"
+      html={"<path d=\"M352 100V192H444L352 100ZM512 192V448H96V32H352L512 192ZM304 80H144V400H464V240H304V80ZM48 352H0V-64H352V-16H48V352ZM232 360H184V312H232V360ZM184 264V216H232V264H184ZM232 168H184V120H232V168Z\" fill=\"currentColor\" transform=\"translate(0 448) scale(1 -1)\" />"}
+    />
+  ),
+);
+
+export const NotesIconSolid = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 512 512"
+      html={"<path d=\"M368 32H96V448H512V176L368 32ZM454 208H336V90L454 208ZM168 376V328H216V376H168ZM216 264H168V216H216V264ZM168 152V104H216V152H168ZM48 328V-16H352V-64H0V352H48V328Z\" fill=\"currentColor\" transform=\"translate(0 448) scale(1 -1)\" />"}
+    />
+  ),
+);
+
+export const NotesIconThin = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 512 512"
+      html={"<path d=\"M336 200V48H112V432H496V208H336V200ZM489 192 352 55V192H489ZM112 32H352L512 192V448H96V32H112ZM16 352H0V-64H352V-48H16V352ZM224 352H192V320H224V352ZM192 256V224H224V256H192ZM224 160H192V128H224V160Z\" fill=\"currentColor\" transform=\"translate(0 448) scale(1 -1)\" />"}
+    />
+  ),
+);
+
+export const NotesMedicalIconLight = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 512 512"
+      html={"<path d=\"M339 64 480 205V416H128V64H339ZM352 32H96V448H512V192L352 32ZM32 352V-32H352V-64H0V352H32ZM272 336H352V288H400V192H352V144H256V192H208V288H256V336H272ZM288 256H240V224H288V176H320V224H368V256H320V304H288V256Z\" fill=\"currentColor\" transform=\"translate(0 448) scale(1 -1)\" />"}
+    />
+  ),
+);
+
+export const NotesMedicalIconRegular = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 512 512"
+      html={"<path d=\"M332 80 464 212V400H144V80H332ZM352 32H96V448H512V192L352 32ZM48 352V-16H352V-64H0V352H48ZM272 328H336V272H392V208H336V152H272V208H216V272H272V328Z\" fill=\"currentColor\" transform=\"translate(0 448) scale(1 -1)\" />"}
+    />
+  ),
+);
+
+export const NotesMedicalIconSolid = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 512 512"
+      html={"<path d=\"M96 32H368L512 176V448H96V32ZM336 336V272H400V208H336V144H272V208H208V272H272V336H336ZM48 328V352H0V-64H352V-16H48V328Z\" fill=\"currentColor\" transform=\"translate(0 448) scale(1 -1)\" />"}
+    />
+  ),
+);
+
+export const NotesMedicalIconThin = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 512 512"
+      html={"<path d=\"M345 48 496 199V432H112V48H345ZM352 32H96V448H512V192L352 32ZM16 352V-48H352V-64H0V352H16ZM272 336H344V280H400V200H344V144H264V200H208V280H264V336H272ZM280 272V264H224V216H280V160H328V216H384V264H328V320H280V272Z\" fill=\"currentColor\" transform=\"translate(0 448) scale(1 -1)\" />"}
+    />
+  ),
+);
+
+export const NotesStickyIconLight = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 512 512"
+      html={"<path d=\"M128 64H320V224H480V416H128V64ZM352 77 467 192H352V77ZM352 32H96V448H512V192L352 32ZM32 336V-32H352V-64H0V352H32V336Z\" fill=\"currentColor\" transform=\"translate(0 448) scale(1 -1)\" />"}
+    />
+  ),
+);
+
+export const NotesStickyIconRegular = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 512 512"
+      html={"<path d=\"M352 192V100L444 192H352ZM512 240V192L352 32H96V448H512V240ZM144 80H304V240H464V400H144V80ZM48 328V-16H352V-64H0V352H48V328Z\" fill=\"currentColor\" transform=\"translate(0 448) scale(1 -1)\" />"}
+    />
+  ),
+);
+
+export const NotesStickyIconSolid = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 512 512"
+      html={"<path d=\"M96 32H368L512 176V448H96V32ZM336 90V208H454L336 90ZM48 328V352H0V-64H352V-16H48V328Z\" fill=\"currentColor\" transform=\"translate(0 448) scale(1 -1)\" />"}
+    />
+  ),
+);
+
+export const NotesStickyIconThin = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 512 512"
+      html={"<path d=\"M112 48H336V208H496V432H112V48ZM352 55 489 192H352V55ZM352 32H96V448H512V192L352 32ZM16 344V-48H352V-64H0V352H16V344Z\" fill=\"currentColor\" transform=\"translate(0 448) scale(1 -1)\" />"}
+    />
+  ),
+);

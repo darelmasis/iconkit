@@ -1,0 +1,69 @@
+import { forwardRef } from "react";
+import { IconBase } from "../../../core/IconBase.js";
+import type { StaticIconProps } from "../../../core/icon.types.js";
+
+export const KeyIconDuoSemibold = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 512 512"
+      html={"<path d=\"M353 448C441 448 513 376 513 288C513 200 441 128 353 128C320 128 290 138 264 154L190 80L231 39L186 -7L145 35L110 0L151 -41L106 -87L19 0L219 200C203 225 193 255 193 288C193 376 264 448 353 448ZM353 384C299 384 257 341 257 288C257 235 299 192 353 192C406 192 449 235 449 288C449 341 406 384 353 384Z\" fill=\"currentColor\" transform=\"translate(0 448) scale(1 -1)\" />\r\n  <path d=\"M257 288C257 320 272 348 296 366C296 366 297 366 297 366C298 367 298 367 299 368C299 368 299 368 299 368C304 371 309 374 315 377C327 381 339 384 353 384C359 384 366 383 372 382C416 373 448 334 449 288C449 242 416 203 372 194C366 193 359 192 352 192C339 192 327 195 315 200C309 202 304 205 299 208C299 208 299 208 299 209C298 209 297 209 297 210C296 210 296 210 296 210C272 228 256 256 256 288ZM257 288Z\" fill=\"currentColor\" transform=\"translate(0 448) scale(1 -1)\" opacity=\"0.4\" />"}
+    />
+  ),
+);
+
+export const KeyIconFillSemibold = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 512 512"
+      html={"<path d=\"M353 448C441 448 513 376 513 288C513 200 441 128 353 128C320 128 290 138 264 154L190 80L231 39L186 -7L145 35L110 0L151 -41L106 -87L19 0L219 200C203 225 193 255 193 288C193 376 264 448 353 448Z\" fill=\"currentColor\" transform=\"translate(0 448) scale(1 -1)\" />"}
+    />
+  ),
+);
+
+export const KeyIconSemibold = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 512 512"
+      html={"<path d=\"M353 448C441 448 513 376 513 288C513 200 441 128 353 128C320 128 290 138 264 154L190 80L231 39L186 -7L145 35L110 0L151 -41L106 -87L19 0L219 200C203 225 193 255 193 288C193 376 264 448 353 448ZM353 384C299 384 257 341 257 288C257 235 299 192 353 192C406 192 449 235 449 288C449 341 406 384 353 384Z\" fill=\"currentColor\" transform=\"translate(0 448) scale(1 -1)\" />"}
+    />
+  ),
+);
+
+export const KeyboardIconDuoSemibold = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 576 512"
+      html={"<path d=\"M512 416C547 416 576 387 576 352V32C576 -3 547 -32 512 -32H64C29 -32 0 -3 0 32V352C0 387 29 416 64 416H512ZM64 32H512V352H64V32ZM416 68H160V124H416V68ZM176 160H112V224H176V160ZM272 160H208V224H272V160ZM368 160H304V224H368V160ZM464 160H400V224H464V160ZM176 256H112V320H176V256ZM272 256H208V320H272V256ZM368 256H304V320H368V256ZM464 256H400V320H464V256Z\" fill=\"currentColor\" transform=\"translate(0 448) scale(1 -1)\" />\r\n  <path d=\"M64 352V32H512V352H64ZM112 320H176V256H112V320ZM112 224H176V160H112V224ZM160 124H416V68H160V124ZM208 320H272V256H208V320ZM208 224H272V160H208V224ZM304 320H368V256H304V320ZM304 224H368V160H304V224ZM400 320H464V256H400V320ZM400 224H464V160H400V224Z\" fill=\"currentColor\" transform=\"translate(0 448) scale(1 -1)\" opacity=\"0.4\" />"}
+    />
+  ),
+);
+
+export const KeyboardIconFillSemibold = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 576 512"
+      html={"<path d=\"M512 416C547 416 576 387 576 352V32C576 -3 547 -32 512 -32H64C29 -32 0 -3 0 32V352C0 387 29 416 64 416H512ZM160 72H416V120H160V72ZM112 160H176V224H112V160ZM208 160H272V224H208V160ZM304 160H368V224H304V160ZM400 160H464V224H400V160ZM112 256H176V320H112V256ZM208 256H272V320H208V256ZM304 256H368V320H304V256ZM400 320V256H464V320H400Z\" fill=\"currentColor\" transform=\"translate(0 448) scale(1 -1)\" />"}
+    />
+  ),
+);
+
+export const KeyboardIconSemibold = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 576 512"
+      html={"<path d=\"M512 416C547 416 576 387 576 352V32C576 -3 547 -32 512 -32H64C29 -32 0 -3 0 32V352C0 387 29 416 64 416H512ZM64 32H512V352H64V32ZM416 68H160V124H416V68ZM176 160H112V224H176V160ZM272 160H208V224H272V160ZM368 160H304V224H368V160ZM464 160H400V224H464V160ZM176 256H112V320H176V256ZM272 256H208V320H272V256ZM368 256H304V320H368V256ZM464 256H400V320H464V256Z\" fill=\"currentColor\" transform=\"translate(0 448) scale(1 -1)\" />"}
+    />
+  ),
+);

@@ -1,0 +1,47 @@
+import { forwardRef } from "react";
+import { IconBase } from "../../../core/IconBase.js";
+import type { StaticIconProps } from "../../../core/icon.types.js";
+
+export const VideoIconRegular = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 560 560"
+      html={"<path d=\"M56 420V364H336V420H56ZM0 364V28H56V364H0ZM336 364V28H392V84H448V140H392V252H448V308H392V364H336ZM448 364V308H504V84H448V28H560V364H448ZM56 28V-28H336V28H56Z\" fill=\"currentColor\" transform=\"translate(0 490) scale(1 -1)\" />"}
+    />
+  ),
+);
+
+export const VideoSlashIconRegular = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 560 560"
+      html={"<path d=\"M0 476V420H56V476H0ZM56 420V364H112V420H56ZM224 420V364H336V420H224ZM112 364V308H168V364H112ZM336 364V252H448V308H392V364H336ZM448 364V308H504V84H560V364H448ZM0 308V28H56V308H0ZM168 308V252H224V308H168ZM224 252V196H280V252H224ZM280 196V140H336V196H280ZM336 140V84H392V140H336ZM392 84V28H448V84H392ZM56 28V-28H336V28H56ZM448 28V-28H504V28H448ZM504 -28V-84H560V-28H504Z\" fill=\"currentColor\" transform=\"translate(0 490) scale(1 -1)\" />"}
+    />
+  ),
+);
+
+export const VolumeIconRegular = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 560 560"
+      html={"<path d=\"M224 448V392H280V0H224V-56H336V448H224ZM168 392V336H224V392H168ZM448 392V336H504V392H448ZM56 336V280H168V336H56ZM504 336V84H560V336H504ZM0 280V112H56V280H0ZM392 280V140H448V280H392ZM56 112V56H168V112H56ZM448 84V28H504V84H448ZM168 56V0H224V56H168Z\" fill=\"currentColor\" transform=\"translate(0 490) scale(1 -1)\" />"}
+    />
+  ),
+);
+
+export const VolumeSlashIconRegular = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 560 560"
+      html={"<path d=\"M0 476V420H56V476H0ZM224 448V392H280V308H336V448H224ZM56 420V364H112V420H56ZM448 392V336H504V392H448ZM112 364V308H168V364H112ZM504 336V84H560V336H504ZM0 308V112H56V308H0ZM168 308V252H224V308H168ZM392 280V196H448V280H392ZM224 252V196H280V252H224ZM280 196V140H336V196H280ZM336 140V84H392V140H336ZM56 112V56H168V112H56ZM392 84V28H448V84H392ZM168 56V0H224V56H168ZM448 28V-28H504V28H448ZM224 0V-56H336V0H224ZM504 -28V-84H560V-28H504Z\" fill=\"currentColor\" transform=\"translate(0 490) scale(1 -1)\" />"}
+    />
+  ),
+);

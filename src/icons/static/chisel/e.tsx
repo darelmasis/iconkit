@@ -1,0 +1,69 @@
+import { forwardRef } from "react";
+import { IconBase } from "../../../core/IconBase.js";
+import type { StaticIconProps } from "../../../core/icon.types.js";
+
+export const EnvelopeIconRegular = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 576 576"
+      html={"<path d=\"M0 456H576V72C576 19 533 -24 480 -24H96C43 -24 0 19 0 72V456ZM480 408H96L288 225L480 408ZM96 342V72C96 45 118 24 144 24H432C459 24 480 45 480 72V342L305 175L288 159L271 175L96 342Z\" fill=\"currentColor\" transform=\"translate(0 504) scale(1 -1)\" />"}
+    />
+  ),
+);
+
+export const EqualsIconRegular = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 384 576"
+      html={"<path d=\"M0 288V262L26 264L386 288V336L26 360L0 362V288ZM0 96V70L26 72L386 96V144L26 168L0 170V96Z\" fill=\"currentColor\" transform=\"translate(0 504) scale(1 -1)\" />"}
+    />
+  ),
+);
+
+export const ExclamationTriangleIconRegular = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 576 576"
+      html={"<path d=\"M288 48C313 48 324 64 324 84C324 104 313 120 288 120C263 120 252 104 252 84C252 64 263 48 288 48ZM334 288H242L264 143H312L334 288ZM225 480 0 24 17 -48H559L576 24L351 480H225ZM524 24H52L288 410L524 24Z\" fill=\"currentColor\" transform=\"translate(0 504) scale(1 -1)\" />"}
+    />
+  ),
+);
+
+export const ExpandIconRegular = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 576 576"
+      html={"<path d=\"M348 499 373 498 517 492H526C530 488 536 482 545 473C554 464 560 458 564 454V445L570 301L571 276C534 276 500 276 490 276C491 283 494 320 499 388L366 236L349 217C323 243 294 272 289 277L308 294L460 427C393 421 355 419 348 418C348 456 348 489 348 499ZM116 5C184 10 221 13 228 14C228 -24 228 -58 228 -67L203 -66L59 -60H50L31 -41C22 -32 16 -26 13 -22L12 -13L6 131L5 156H86C85 149 83 111 77 44L210 196L227 215C253 189 282 160 287 155L268 138L116 5Z\" fill=\"currentColor\" transform=\"translate(0 504) scale(1 -1)\" />"}
+    />
+  ),
+);
+
+export const EyeIconRegular = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 576 576"
+      html={"<path d=\"M8 196C17 270 40 336 86 383C133 430 200 456 289 456C377 456 444 430 491 383C537 336 560 270 569 196L570 192L569 187C556 127 528 74 481 36C433 -3 369 -24 288 -24C208 -24 143 -3 96 36C49 74 21 127 8 187L7 192L8 196ZM126 73C163 43 216 24 288 24C361 24 413 43 451 73C486 102 510 143 521 192C510 241 486 282 451 311C448 313 445 315 442 318C452 294 456 267 456 240C456 196 445 154 416 122C387 90 344 72 288 72C233 72 190 90 161 122C132 154 120 196 120 240C120 267 125 294 135 318C132 315 129 313 126 311C90 282 67 241 56 192C67 143 90 102 126 73ZM288 360C253 360 231 347 216 327C201 307 192 277 192 240C192 203 201 173 216 153C231 133 253 120 288 120C323 120 346 133 361 153C376 173 384 203 384 240C384 277 376 307 361 327C346 347 324 360 288 360ZM288 192C255 192 240 213 240 240C240 266 255 288 288 288C322 288 336 266 336 240C336 213 322 192 288 192Z\" fill=\"currentColor\" transform=\"translate(0 504) scale(1 -1)\" />"}
+    />
+  ),
+);
+
+export const EyeSlashIconRegular = /* @__PURE__ */ forwardRef<SVGSVGElement, StaticIconProps>(
+  (props, ref) => (
+    <IconBase
+      {...props}
+      ref={ref}
+      viewBox="0 0 576 576"
+      html={"<path d=\"M8 463 536 -65 569 -31 492 46C533 83 557 132 569 187L570 192L569 196C560 270 537 336 491 383C444 430 377 456 288 456C221 456 167 441 124 414L41 497L8 463ZM214 324C215 325 215 326 216 327C231 347 253 360 289 360C324 360 346 347 361 327C376 307 385 277 385 240C385 212 380 187 370 168L328 210C334 218 337 229 337 240C337 266 322 288 289 288C276 288 266 285 259 280L214 324ZM416 122C445 154 456 196 456 240C456 267 452 294 442 318C445 315 448 313 451 311C486 282 510 241 521 192C510 147 490 108 458 80L416 122ZM284 120C252 121 230 134 216 152C205 167 198 187 194 210L124 280C122 267 120 254 120 240C120 196 132 154 161 122C190 90 233 72 288 72C303 72 316 73 329 75L284 120ZM109 295 58 347C30 305 15 253 8 196L7 192L8 187C21 127 49 74 96 36C143 -3 208 -24 288 -24C334 -24 374 -17 409 -5L371 34C347 27 319 24 288 24C216 24 163 43 126 73C90 102 67 143 56 192C65 233 83 268 109 295Z\" fill=\"currentColor\" transform=\"translate(0 504) scale(1 -1)\" />"}
+    />
+  ),
+);

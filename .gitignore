@@ -1,0 +1,17 @@
+node_modules/
+website/node_modules/
+dist/
+website/dist/
+assets/icons/glifos/
+output/
+.playwright-cli/
+.npmrc
+!.npmrc.example
+.env
+.env.*
+!.env.example
+*.log
+*.tgz
+.DS_Store
+assets/icons/glifos/
+

@@ -1,0 +1,4 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512">
+  <path d="M576 384H0V240C27 240 48 218 48 192C48 165 27 144 0 144V0H576V144C550 144 528 165 528 192C528 218 550 240 576 240V384ZM160 272V112H416V272H160ZM112 320H464V64H112V320Z" fill="currentColor" transform="translate(0 448) scale(1 -1)" />
+</svg>

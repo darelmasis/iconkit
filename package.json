@@ -1,0 +1,209 @@
+{
+  "name": "iconkit",
+  "version": "0.1.0",
+  "description": "A React SVG icon library with 17 styles and generated, tree-shakeable icon components",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/darelmasis/iconkit.git"
+  },
+  "homepage": "https://github.com/darelmasis/iconkit",
+  "bugs": {
+    "url": "https://github.com/darelmasis/iconkit/issues"
+  },
+  "keywords": [
+    "react",
+    "svg",
+    "icons",
+    "icon-library",
+    "tree-shaking",
+    "typescript"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "type": "module",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./icons/*": {
+      "types": "./dist/icons/generated/*.d.ts",
+      "import": "./dist/icons/generated/*.js"
+    },
+    "./brands": {
+      "types": "./dist/styles/generated/brands/index.d.ts",
+      "import": "./dist/styles/generated/brands/index.js"
+    },
+    "./brands/*": {
+      "types": "./dist/styles/generated/brands/*.d.ts",
+      "import": "./dist/styles/generated/brands/*.js"
+    },
+    "./chisel": {
+      "types": "./dist/styles/generated/chisel/index.d.ts",
+      "import": "./dist/styles/generated/chisel/index.js"
+    },
+    "./chisel/*": {
+      "types": "./dist/styles/generated/chisel/*.d.ts",
+      "import": "./dist/styles/generated/chisel/*.js"
+    },
+    "./classic": {
+      "types": "./dist/styles/generated/classic/index.d.ts",
+      "import": "./dist/styles/generated/classic/index.js"
+    },
+    "./classic/*": {
+      "types": "./dist/styles/generated/classic/*.d.ts",
+      "import": "./dist/styles/generated/classic/*.js"
+    },
+    "./duotone": {
+      "types": "./dist/styles/generated/duotone/index.d.ts",
+      "import": "./dist/styles/generated/duotone/index.js"
+    },
+    "./duotone/*": {
+      "types": "./dist/styles/generated/duotone/*.d.ts",
+      "import": "./dist/styles/generated/duotone/*.js"
+    },
+    "./etch": {
+      "types": "./dist/styles/generated/etch/index.d.ts",
+      "import": "./dist/styles/generated/etch/index.js"
+    },
+    "./etch/*": {
+      "types": "./dist/styles/generated/etch/*.d.ts",
+      "import": "./dist/styles/generated/etch/*.js"
+    },
+    "./graphite": {
+      "types": "./dist/styles/generated/graphite/index.d.ts",
+      "import": "./dist/styles/generated/graphite/index.js"
+    },
+    "./graphite/*": {
+      "types": "./dist/styles/generated/graphite/*.d.ts",
+      "import": "./dist/styles/generated/graphite/*.js"
+    },
+    "./jelly": {
+      "types": "./dist/styles/generated/jelly/index.d.ts",
+      "import": "./dist/styles/generated/jelly/index.js"
+    },
+    "./jelly/*": {
+      "types": "./dist/styles/generated/jelly/*.d.ts",
+      "import": "./dist/styles/generated/jelly/*.js"
+    },
+    "./mosaic": {
+      "types": "./dist/styles/generated/mosaic/index.d.ts",
+      "import": "./dist/styles/generated/mosaic/index.js"
+    },
+    "./mosaic/*": {
+      "types": "./dist/styles/generated/mosaic/*.d.ts",
+      "import": "./dist/styles/generated/mosaic/*.js"
+    },
+    "./notdog": {
+      "types": "./dist/styles/generated/notdog/index.d.ts",
+      "import": "./dist/styles/generated/notdog/index.js"
+    },
+    "./notdog/*": {
+      "types": "./dist/styles/generated/notdog/*.d.ts",
+      "import": "./dist/styles/generated/notdog/*.js"
+    },
+    "./pixel": {
+      "types": "./dist/styles/generated/pixel/index.d.ts",
+      "import": "./dist/styles/generated/pixel/index.js"
+    },
+    "./pixel/*": {
+      "types": "./dist/styles/generated/pixel/*.d.ts",
+      "import": "./dist/styles/generated/pixel/*.js"
+    },
+    "./sharp": {
+      "types": "./dist/styles/generated/sharp/index.d.ts",
+      "import": "./dist/styles/generated/sharp/index.js"
+    },
+    "./sharp/*": {
+      "types": "./dist/styles/generated/sharp/*.d.ts",
+      "import": "./dist/styles/generated/sharp/*.js"
+    },
+    "./sharp-duotone": {
+      "types": "./dist/styles/generated/sharp-duotone/index.d.ts",
+      "import": "./dist/styles/generated/sharp-duotone/index.js"
+    },
+    "./sharp-duotone/*": {
+      "types": "./dist/styles/generated/sharp-duotone/*.d.ts",
+      "import": "./dist/styles/generated/sharp-duotone/*.js"
+    },
+    "./slab": {
+      "types": "./dist/styles/generated/slab/index.d.ts",
+      "import": "./dist/styles/generated/slab/index.js"
+    },
+    "./slab/*": {
+      "types": "./dist/styles/generated/slab/*.d.ts",
+      "import": "./dist/styles/generated/slab/*.js"
+    },
+    "./thumbprint": {
+      "types": "./dist/styles/generated/thumbprint/index.d.ts",
+      "import": "./dist/styles/generated/thumbprint/index.js"
+    },
+    "./thumbprint/*": {
+      "types": "./dist/styles/generated/thumbprint/*.d.ts",
+      "import": "./dist/styles/generated/thumbprint/*.js"
+    },
+    "./utility": {
+      "types": "./dist/styles/generated/utility/index.d.ts",
+      "import": "./dist/styles/generated/utility/index.js"
+    },
+    "./utility/*": {
+      "types": "./dist/styles/generated/utility/*.d.ts",
+      "import": "./dist/styles/generated/utility/*.js"
+    },
+    "./vellum": {
+      "types": "./dist/styles/generated/vellum/index.d.ts",
+      "import": "./dist/styles/generated/vellum/index.js"
+    },
+    "./vellum/*": {
+      "types": "./dist/styles/generated/vellum/*.d.ts",
+      "import": "./dist/styles/generated/vellum/*.js"
+    },
+    "./whiteboard": {
+      "types": "./dist/styles/generated/whiteboard/index.d.ts",
+      "import": "./dist/styles/generated/whiteboard/index.js"
+    },
+    "./whiteboard/*": {
+      "types": "./dist/styles/generated/whiteboard/*.d.ts",
+      "import": "./dist/styles/generated/whiteboard/*.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md",
+    "THIRD_PARTY_NOTICES.md"
+  ],
+  "sideEffects": false,
+  "scripts": {
+    "icons:validate": "tsx scripts/validate-icons.ts",
+    "icons:optimize": "tsx scripts/optimize-icons.ts",
+    "icons:generate": "tsx scripts/generate-components.ts",
+    "icons:build": "npm run icons:validate && npm run icons:generate",
+    "build": "npm run icons:build && tsup && tsx scripts/generate-declarations.ts",
+    "dev": "npm run build -- --watch",
+    "typecheck": "tsc --noEmit",
+    "test": "tsx --test tests/*.test.ts",
+    "website:install": "npm run build && npm install --prefix website",
+    "website:dev": "npm run build && npm run dev --prefix website",
+    "website:build": "npm run build && npm run build --prefix website"
+  },
+  "peerDependencies": {
+    "react": ">=18"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.5",
+    "@types/react": "^18.3.18",
+    "@types/react-dom": "^18.3.5",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "svgo": "^3.3.2",
+    "tsup": "^8.3.5",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.3"
+  }
+}
